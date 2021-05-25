@@ -30,7 +30,7 @@ Após clicar na opção inserir será aberta uma nova tela para inserir os dados
 ![6.png](https://i.postimg.cc/P5CmMMXy/6.png)
 
 1. Nome: Nesse campo deve ser informado um nome para o domínio.<br/>
-2. Tipo: Nessa opção deve ser selecionado um tipo de dados em que esse domínio irá possuir, no momento são 17 tipos de dados disponíveis para uso no sistema:<br/>
+2. Tipo: Nessa opção deve ser selecionado um tipo de dados em que esse domínio irá possuir, no momento são 20 tipos de dados disponíveis para uso no sistema:<br/>
 
 
 | Tipo de dados  |  Tipo de dados  | Tipo de dados  |  Tipo de dados  | Tipo de dados  
@@ -38,7 +38,7 @@ Após clicar na opção inserir será aberta uma nova tela para inserir os dados
 |  Numérico |  Texto   | Data |  Hora   | Data e hora | 
 | Combo | Radio |  Prompt |  Check | Upload |
 | Máscara | Memorando | Autonumerado | Line| Editor |
-| Comentário | Partes|  /  |  /  |  /  |
+| Comentário | Partes|  IPTU  |  CMC  |  INCRA  |
 
 ### VALIDAÇÕES<br/>
 1. Expressão regular.<br/>
@@ -296,6 +296,19 @@ permitir que ele consiga inserir ou alterar algum valor dentro do mesmo.
 4. Confirmar e salvar domínio.
 
 ![Dom-Partes.png](https://i.postimg.cc/QNgGwTsD/Dom-Partes.png)
+
+### TIPO DE DADO IPTU
+
+![Tipo-Dado-IPTU.png](https://i.postimg.cc/Sx5KS8zt/Tipo-Dado-IPTU.png)
+
+### TIPO DE DADO CMC
+
+![Tipo-Dado-CMC.png](https://i.postimg.cc/CLc129M0/Tipo-Dado-CMC.png)
+
+### TIPO DE DADO INCRA
+
+![Tipo-Dado-Incra.png](https://i.postimg.cc/cL6HGT6n/Tipo-Dado-Incra.png)
+
 
 ## Tabelas
 

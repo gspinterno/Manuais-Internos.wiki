@@ -1,38 +1,40 @@
 O intuito desse manual é facilitar o desenvolvimento de domínios, tabelas, colunas e formulários.
 ## Domínio
-Criar um domínio é o primeiro passo que deve ser realizado antes de ser criado um formulário, sendo assim ele deve ser definido como uma base do que será aceito dentro do campo inserido em determinado formulário.
-Para acessar a tela de domínios você deve seguir os seguintes passos representados na foto ao lado em que se encontra o menu, ele também é encontrado no canto esquerdo da tela do sistema.
-1- Administrativo > 2- Formulários > 3- Domínios
-Após clicar na opção Domínios uma tela será aberta conforme a imagem abaixo:
-Dentro dessa tela se encontra seis opções na qual o usuário pode interagir, seja para criar um domínio, exportar para uma planilha ou para um arquivo PDF, realizar alguma consulta de domínios através da aba de filtros e editar ou excluir determinado domínio.
-1- Inserir – Essa opção permite inserir um novo domínio, para saber como inserir um novo domínio clique aqui.
-2- Excel – Exporta os domínios para uma planilha em Excel conforme se encontram na grid da tela.
-3- PDF – Exporta os domínios para um arquivo PDF conforme se encontram na grid da tela.
-4- Filtrar – Local onde é possível realizar a busca de determinado domínio descrevendo informações dele como no caso o nome.
-5- Editar – Quando clicado no ícone que possui um formato de lápis será aberta uma nova tela na qual é possível editar as configurações realizadas dentro desse domínio.
-6- Excluir – Para que você consiga excluir um determinado domínio, será necessário clicar no ícone com o formato de um X, uma nova tela será aberta informando os dados desse domínio e pedindo para você confirmar a exclusão dele.
-Inserir um novo domínio
+Criar um domínio é o primeiro passo que deve ser realizado antes de ser criado um formulário, sendo assim ele deve ser definido como uma base do que será aceito dentro do campo inserido em determinado formulário.<br/>
+
+Para acessar a tela de domínios você deve seguir os seguintes passos representados na foto ao lado em que se encontra o menu, ele também é encontrado no canto esquerdo da tela do sistema.<br/>
+1- Administrativo > 2- Formulários > 3- Domínios<br/>
+![1.png](https://i.postimg.cc/ncR47WJM/1.png)
+
+Após clicar na opção Domínios uma tela será aberta conforme a imagem abaixo:<br/>
+![2.png](https://i.postimg.cc/MTSVq2y3/2.png)
+
+Dentro dessa tela se encontra seis opções na qual o usuário pode interagir, seja para criar um domínio, exportar para uma planilha ou para um arquivo PDF, realizar alguma consulta de domínios através da aba de filtros e editar ou excluir determinado domínio.<br/>
+1- Inserir – Essa opção permite inserir um novo domínio, para saber como inserir um novo domínio clique aqui.<br/>
+2- Excel – Exporta os domínios para uma planilha em Excel conforme se encontram na grid da tela.<br/>
+3- PDF – Exporta os domínios para um arquivo PDF conforme se encontram na grid da tela.<br/>
+4- Filtrar – Local onde é possível realizar a busca de determinado domínio descrevendo informações dele como no caso o nome.<br/>
+5- Editar – Quando clicado no ícone que possui um formato de lápis será aberta uma nova tela na qual é possível editar as configurações realizadas dentro desse domínio.<br/>
+6- Excluir – Para que você consiga excluir um determinado domínio, será necessário clicar no ícone com o formato de um X, uma nova tela será aberta informando os dados desse domínio e pedindo para você confirmar a exclusão dele.<br/>
+![3.png](https://i.postimg.cc/7hPzJ3tg/3.png)
+
+## Inserir um novo domínio
 Após clicar na opção inserir será aberta uma nova tela para inserir os dados do domínio que será criado, nessa tela se encontra a opção Geral na qual devem ser colocadas as informações referentes ao domínio que deseja criar e a opção de Validações que é usada para adicionar qualquer expressão que retorne um erro quando a expressão não retornar um valor verdadeiro.
-A- Geral
-1- Nome: Nesse campo deve ser informado um nome para o domínio.
-2- Tipo: Nessa opção deve ser selecionado um tipo de dados em que esse domínio irá possuir, no momento são 17 tipos de dados disponíveis para uso no sistema:
-Numérico
-Texto
-Data
-Hora
-Data e hora
-Combo
-Radio
-Prompt
-Check
-Upload
-Máscara
-Memorando
-Autonumerado
-Line
-Editor
-Comentário
-Partes
+A- Geral<br/>
+![4.png](https://i.postimg.cc/sgb5HZ1r/4.png)
+
+1- Nome: Nesse campo deve ser informado um nome para o domínio.<br/>
+2- Tipo: Nessa opção deve ser selecionado um tipo de dados em que esse domínio irá possuir, no momento são 17 tipos de dados disponíveis para uso no sistema:<br/>
+
+
+| Tipo de dados  |  Tipo de dados  | Tipo de dados  |  Tipo de dados  | Tipo de dados  
+| -------- | -------- | -------- | -------- |--------  |
+|  Numérico |  Texto   | Data |  Hora   | Data e hora | 
+| Combo | Radio |  Prompt |  Check | Upload |
+| Máscara | Memorando | Autonumerado | Line| Editor |
+| Comentário | Partes|  /  |  /  |  /  |
+
+
 B- Validações
 1- Expressão regular
 2- Mensagem de erro

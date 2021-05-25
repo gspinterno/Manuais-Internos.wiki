@@ -44,17 +44,21 @@ Após clicar na opção inserir será aberta uma nova tela para inserir os dados
 5. Confirmar.<br/>
 ![5.png](https://i.postimg.cc/JhJZf4BB/5.png)
 
-### Tipo de dado Numérico
+### TIPO DE DADO NUMÉRICO
+
 Esse tipo de dado é usado quando o campo que será inserido no formulário receba algum valor numérico.
-1. Tamanho: Dentro desse campo deve ser informado qual tamanho máximo de caracteres que será aceito por campos que possuírem esse domínio.
-2. Decimais: Deve ser definido até quantas casas decimais o valor numérico pode possuir.
-3. Obrigatório: Quando essa opção for selecionada, qualquer campo que possuir esse domínio automaticamente será obrigatório possuírem algum valor, também é possível inserir uma condição extra para que o campo seja obrigatório ou não.
-4. Valor inicial é uma expressão: Caso queira inserir um valor inicial no qual seja uma expressão, marque essa opção e informe a expressão dentro do campo “Valor inicial”. Ex: new Date().toLocaleString(), essa expressão vai exibir a data e horário atual em que o formulário foi aberto.
-5. Valor inicial: Local onde deve ser informado um valor no qual os campos que possuírem esse domínio irão receber no momento em que o formulário fosse executado.
-6. Somente leitura: Após marcar essa opção os campos do formulário que usarem esse domínio serão apenas visíveis para o usuário sem permitir que ele consiga inserir ou alterar algum valor dentro do mesmo.
-7. Confirmar e salvar domínio.
-Para voltar na página em que se encontram os outros tipos de dados clique aqui.
-Tipo de dado Texto
+
+1. Tamanho: Dentro desse campo deve ser informado qual tamanho máximo de caracteres que será aceito por campos que possuírem esse domínio.<br/>
+2. Decimais: Deve ser definido até quantas casas decimais o valor numérico pode possuir.<br/>
+3. Obrigatório: Quando essa opção for selecionada, qualquer campo que possuir esse domínio automaticamente será obrigatório possuírem algum valor, também é possível inserir uma condição extra para que o campo seja obrigatório ou não.<br/>
+4. Valor inicial é uma expressão: Caso queira inserir um valor inicial no qual seja uma expressão, marque essa opção e informe a expressão dentro do campo “Valor inicial”. Ex: new Date().toLocaleString(), essa expressão vai exibir a data e horário atual em que o formulário foi aberto.<br/>
+5. Valor inicial: Local onde deve ser informado um valor no qual os campos que possuírem esse domínio irão receber no momento em que o formulário fosse executado.<br/>
+6. Somente leitura: Após marcar essa opção os campos do formulário que usarem esse domínio serão apenas visíveis para o usuário sem permitir que ele consiga inserir ou alterar algum valor dentro do mesmo.<br/>
+7. Confirmar e salvar domínio.<br/>
+
+![7.png](https://i.postimg.cc/fLfXb2Cz/7.png)]
+
+### TIPO DE DADO TEXTO
 Esse tipo de dado é usado quando o campo que será inserido no formulário receba algum valor no formato de texto.
 1. Tamanho: Dentro desse campo deve ser informado qual tamanho máximo de caracteres que será aceito por campos que possuírem esse domínio.
 2. Obrigatório: Quando essa opção for selecionada, qualquer campo que possuir esse domínio automaticamente será obrigatório possuírem algum valor, também é possível inserir uma condição extra para que o campo seja obrigatório ou não.
@@ -63,7 +67,9 @@ Esse tipo de dado é usado quando o campo que será inserido no formulário rece
 5. Somente leitura: Após marcar essa opção os campos do formulário que usarem esse domínio serão apenas visíveis para o usuário sem permitir que ele consiga inserir ou alterar algum valor dentro do mesmo.
 6. Confirmar e salvar domínio.
 Para voltar na página em que se encontram os outros tipos de dados clique aqui.
-Tipo de dado Data
+
+### TIPO DE DADO DATA
+
 Esse tipo de dado é usado quando o campo que será inserido no formulário receba algum valor no formato de data.
 1. Obrigatório: Quando essa opção for selecionada, qualquer campo que possuir esse domínio automaticamente será obrigatório possuírem algum valor, também é possível inserir uma condição extra para que o campo seja obrigatório ou não.
 2. Tipo valor inicial: Essa opção é usada para definir um valor em que aparecerá no campo que possuir esse domínio, assim que o formulário for aberto será mostrado no campo o valor definido dentro do domínio.
@@ -77,20 +83,23 @@ Os valores que podem ser definidos são:
  Calculado – Essa opção permite informar um operador no qual definirá se os dias informados serão somados ou reduzidos da data atual em que o formulário for aberto.
 3. Somente leitura: Após marcar essa opção os campos do formulário que usarem esse domínio serão apenas visíveis para o usuário sem permitir que ele consiga inserir ou alterar algum valor dentro do mesmo.
 4. Confirmar e salvar domínio.
-Para voltar na página em que se encontram os outros tipos de dados clique aqui.
-Tipo de dado Hora
+
+### TIPO DE DADO HORA
+
 Esse tipo de dado é usado quando o campo que será inserido no formulário receba algum valor no formato de hora.
 1. Obrigatório: Quando essa opção for selecionada, qualquer campo que possuir esse domínio automaticamente será obrigatório possuírem algum valor, também é possível inserir uma condição extra para que o campo seja obrigatório ou não.
 2. Somente leitura: Após marcar essa opção os campos do formulário que usarem esse domínio serão apenas visíveis para o usuário sem permitir que ele consiga inserir ou alterar algum valor dentro do mesmo.
 3. Confirmar e salvar domínio.
-Para voltar na página em que se encontram os outros tipos de dados clique aqui.
-Tipo de dado Data e hora
+
+### TIPO DE DADO DATA E HORA
+
 Esse tipo de dado é usado quando o campo que será inserido no formulário receba algum valor no formato de data e hora.
 1. Obrigatório: Quando essa opção for selecionada, qualquer campo que possuir esse domínio automaticamente será obrigatório possuírem algum valor, também é possível inserir uma condição extra para que o campo seja obrigatório ou não.
 2. Somente leitura: Após marcar essa opção os campos do formulário que usarem esse domínio serão apenas visíveis para o usuário sem permitir que ele consiga inserir ou alterar algum valor dentro do mesmo.
 3. Confirmar e salvar domínio.
-Para voltar na página em que se encontram os outros tipos de dados clique aqui.
-Tipo de dado Combo
+
+### TIPO DE DADO COMBO
+
 Esse tipo de dado é usado para que o campo que será inserido no formulário possua os valores de seleção conforme no provedor inserido no domínio.
 1. Obrigatório: Quando essa opção for selecionada, qualquer campo que possuir esse domínio automaticamente será obrigatório possuírem algum valor, também é possível inserir uma condição extra para que o campo seja obrigatório ou não.
 2. Valor inicial: Nesse campo é possível definir um valor em que será iniciado no combo assim que o formulário for aberto.
@@ -101,8 +110,9 @@ Esse tipo de dado é usado para que o campo que será inserido no formulário po
  Banco de dados: Busca os valores que se encontram no banco de dados, para realizar essa busca deve ser informada a conexão, os códigos Sqls necessários, o campo código e o campo descrição.
  Webservice: Busca os valores que se encontram em um determinado webservice , deve ser informada a conexão, o método do mesmo e sua Url.
 6. Confirmar e salvar domínio.
-Para voltar na página em que se encontram os outros tipos de dados clique aqui.
-Tipo de dado Radio
+
+### TIPO DE DADO RADIO
+
 Esse tipo de dado é usado para que o campo que será inserido no formulário possua os valores os valores de seleção no formato de botões, os valores serão conforme no provedor inserido no domínio.
 1. Obrigatório: Quando essa opção for selecionada, qualquer campo que possuir esse domínio automaticamente será obrigatório possuírem algum valor, também é possível inserir uma condição extra para que o campo seja obrigatório ou não.
 2. Somente leitura: Após marcar essa opção os campos do formulário que usarem esse domínio serão apenas visíveis para o usuário sem permitir que ele consiga inserir ou alterar algum valor dentro do mesmo.
@@ -112,8 +122,9 @@ Esse tipo de dado é usado para que o campo que será inserido no formulário po
  Banco de dados: Busca os valores que se encontram no banco de dados, para realizar essa busca deve ser informada a conexão, os códigos Sqls necessários, o campo código e o campo descrição.
  Webservice: Busca os valores que se encontram em um determinado webservice , deve ser informada a conexão, o método do mesmo e sua Url.
 5. Confirmar e salvar domínio.
-Para voltar na página em que se encontram os outros tipos de dados clique aqui.
-Tipo de dado Prompt
+
+### TIPO DE DADO PROMPT
+
 Esse tipo de dado é usado para que o campo que será inserido no formulário possua os valores de seleção dentro de um prompt, os valores serão conforme no provedor inserido no domínio.
 1. Obrigatório: Quando essa opção for selecionada, qualquer campo que possuir esse domínio automaticamente será obrigatório possuírem algum valor, também é possível inserir uma condição extra para que o campo seja obrigatório ou não.
 2. Somente leitura: Após marcar essa opção os campos do formulário que usarem esse domínio serão apenas visíveis para o usuário sem permitir que ele consiga inserir ou alterar algum valor dentro do mesmo.
@@ -123,13 +134,15 @@ Esse tipo de dado é usado para que o campo que será inserido no formulário po
  Webservice: Busca os valores que se encontram em um determinado webservice , deve ser informada a conexão, o método do mesmo e sua Url.
 4. Código do domínio que será criado.
 5. Confirmar e salvar domínio.
-Para voltar na página em que se encontram os outros tipos de dados clique aqui.
-Tipo de dado Check
+
+### TIPO DE DADO CHECK
+
 Esse tipo de dado é usado para que o campo que será inserido no formulário possua os valores de seleção dentro de um prompt, os valores serão conforme no provedor inserido no domínio.
 1. Somente leitura: Após marcar essa opção os campos do formulário que usarem esse domínio serão apenas visíveis para o usuário sem permitir que ele consiga inserir ou alterar algum valor dentro do mesmo.
 2. Confirmar e salvar domínio.
-Para voltar na página em que se encontram os outros tipos de dados clique aqui.
-Tipo de dado Upload
+
+### TIPO DE DADO UPLOAD
+
 Esse tipo de dado é usado para permitir que seja inserido algum arquivo dentro do campo que usar esse domínio.
 1. Tipos: Essa tela mostra alguns tipos de arquivos que podem ser aceitos no Upload de determinado arquivo no campo, para que seja aceito um tipo de arquivo deverá ser selecionado qual arquivo você deseja que o usuário consiga inserir no campo.
 2. Publicar: Quando marcada essa opção, o arquivo que foi realizado o upload será publicado na pasta digital do processo.
@@ -137,23 +150,26 @@ Esse tipo de dado é usado para permitir que seja inserido algum arquivo dentro 
 4. Obrigatório: Quando essa opção for selecionada, qualquer campo que possuir esse domínio automaticamente será obrigatório possuírem algum valor, também é possível inserir uma condição extra para que o campo seja obrigatório ou não.
 5. Somente leitura: Após marcar essa opção os campos do formulário que usarem esse domínio serão apenas visíveis para o usuário sem permitir que ele consiga inserir ou alterar algum valor dentro do mesmo.
 6. Confirmar e salvar domínio.
-Para voltar na página em que se encontram os outros tipos de dados clique aqui.
-Tipo de dado Máscara
+
+### TIPO DE DADO MÁSCARA
+
 Esse tipo de dado é usado quando o campo que será inserido no formulário receba algum valor no formato em que foi definido no domínio.
 1. Máscara: É uma cadeia de caracteres que indica o formato de valores de entrada válidos, para definir um determinado formato deve ser inserido “#” como se fosse as posições dos caracteres que vão ser inseridos no campo, exemplo: CEP: 99999-999 / #####-###.
 2. Obrigatório: Quando essa opção for selecionada, qualquer campo que possuir esse domínio automaticamente será obrigatório possuírem algum valor, também é possível inserir uma condição extra para que o campo seja obrigatório ou não.
 3. Somente leitura: Após marcar essa opção os campos do formulário que usarem esse domínio serão apenas visíveis para o usuário sem permitir que ele consiga inserir ou alterar algum valor dentro do mesmo.
 4. Confirmar e salvar domínio.
-Para voltar na página em que se encontram os outros tipos de dados clique aqui.
-Tipo de dado Memorando
+
+### TIPO DE DADO MEMORANDO
+
 Esse tipo de dado é usado quando o campo que será inserido no formulário possua um formato de memorando, no qual permite inserir mensagens de textos ou outros caracteres.
 1. Obrigatório: Quando essa opção for selecionada, qualquer campo que possuir esse domínio automaticamente será obrigatório possuírem algum valor, também é possível inserir uma condição extra para que o campo seja obrigatório ou não.
 2. Somente leitura: Após marcar essa opção os campos do formulário que usarem esse domínio serão apenas visíveis para o usuário sem permitir que ele consiga inserir ou alterar algum valor dentro do mesmo.
 3. Confirmar e salvar domínio.
-Para voltar na página em que se encontram os outros tipos de dados clique aqui.
-Tipo de dado Autonumerado
+
+### TIPO DE DADO AUTONUMERADO
+
 Esse tipo de dado é usado para que o campo que será inserido no
-formulário seja autonumerado conforme a execução do formulário.
+formulário seja auto numerado conforme a execução do formulário.
 1. Obrigatório: Quando essa opção for selecionada, qualquer campo que
 possuir esse domínio automaticamente será obrigatório possuírem
 algum valor, também é possível inserir uma condição extra para que o
@@ -163,9 +179,9 @@ que usarem esse domínio serão apenas visíveis para o usuário sem
 permitir que ele consiga inserir ou alterar algum valor dentro do
 mesmo.
 3. Confirmar e salvar domínio.
-Para voltar na página em que se encontram os outros tipos de dados clique
-aqui.
-Tipo de dado Line
+
+### TIPO DE DADO LINE
+
 Esse tipo de dado é usado para que o campo que será inserido no
 formulário possua o formato de uma linha.
 1. Obrigatório: Quando essa opção for selecionada, qualquer campo que
@@ -177,9 +193,9 @@ que usarem esse domínio serão apenas visíveis para o usuário sem
 permitir que ele consiga inserir ou alterar algum valor dentro do
 mesmo.
 3. Confirmar e salvar domínio.
-Para voltar na página em que se encontram os outros tipos de dados clique
-aqui.
-Tipo de dado Editor
+
+### TIPO DE DADO EDITOR
+
 Esse tipo de dado é usado para que o campo que será inserido no
 formulário seja um editor de texto, no qual o usuário consegue editar a
 formatação do texto em que será inserido dentro do campo.
@@ -192,9 +208,9 @@ que usarem esse domínio serão apenas visíveis para o usuário sem
 permitir que ele consiga inserir ou alterar algum valor dentro do
 mesmo.
 3. Confirmar e salvar domínio.
-Para voltar na página em que se encontram os outros tipos de dados clique
-aqui.
-Tipo de dado Comentário
+
+### TIPO DE DADO COMENTÁRIO
+
 Esse tipo de dado é usado para que o campo que será inserido no
 formulário seja somente um comentário que foi inserido nas propriedades
 do campo.
@@ -207,9 +223,9 @@ que usarem esse domínio serão apenas visíveis para o usuário sem
 permitir que ele consiga inserir ou alterar algum valor dentro do
 mesmo.
 3. Confirmar e salvar domínio.
-Para voltar na página em que se encontram os outros tipos de dados clique
-aqui.
-Tipo de dado Partes
+
+### TIPO DE DADO PARTES
+
 Esse tipo de dados é usado em campos que vão permitir realizar o cadastro
 de pessoas que não são cadastrados no sistema.
 1. Tipos:
@@ -230,7 +246,9 @@ campo seja obrigatório ou não.
 que usarem esse domínio serão apenas visíveis para o usuário sem
 permitir que ele consiga inserir ou alterar algum valor dentro do mesmo.
 4. Confirmar e salvar domínio.
+
 ## Tabelas
+
 Uma tabela é um conjunto de dados dispostos em número infinito de colunas e
 número ilimitado de linhas, ela é usada dentro de um formulário dinâmico para que
 seja possível realizar interação de usuário e sistema.
@@ -271,8 +289,11 @@ da tabela, por padrão o código da tabela se baseia no nome, mas é possível m
 Após informar o nome e o código clique em confirmar para criar a tabela, exemplo:
 Após a tabela ser criada você pode acessar a tela de colunas seguindo a seguinte
 etapa:
-1. Clique na opção colunas para ser redirecionado para a tela de colunas.
+
+1. Selecione a opção **colunas** para ser redirecionado para a tela de colunas.
+
 ## Colunas
+
 As colunas são consideradas os campos da tabela, elas caracterizam os tipos de
 dados que deverão constar na tabela.
 Dentro dessa tela se encontra seis opções na qual o usuário pode interagir, seja para
@@ -293,7 +314,9 @@ dessa coluna.
 necessário clicar no ícone com o formato de um X, uma nova tela será aberta
 informando os dados dessa coluna e pedindo para você confirmar a exclusão
 dela.
+
 ## Inserir uma nova coluna
+
 Após clicar na opção inserir será aberta uma nova tela para inserir os dados da coluna
 que será criada, possuindo então três campos para que sejam preenchidos:
 1. Nome da coluna.
@@ -303,7 +326,9 @@ código da coluna se baseia no nome, mas é possível mudá-lo.
 Exemplo: Nome: Teste / Código: TESTE.
 4. Após informar o nome, o domínio e o código clique em confirmar para criar a
 coluna.
+
 ## Formulário
+
 Depois de criar domínios, tabelas e colunas é que você conseguirá criar formulários,
 um formulário é um documento pré-impresso onde são preenchidos os dados e
 informações nos campos presentes na tela, esses dados preenchidos permitem a
@@ -314,12 +339,14 @@ seguintes passos representados na foto ao lado em que
 se encontra o menu, ele também é encontrado no canto
 esquerdo da tela do sistema.
 1. Administrativo > 2. Formulários > 3. Formulários
+
 Após clicar na opção Formulários uma tela será aberta conforme a imagem abaixo:
 Dentro dessa tela se encontra nove opções na qual o usuário pode interagir, seja para
 criar um formulário, exportar para uma planilha ou para um arquivo PDF, importar
 algum formulário, realizar alguma consulta de formulários através da aba de filtros,
 editar ou excluir determinado formulário, verificar as versões e até mesmo copiar
 determinado formulário.
+
 1. Inserir – Essa opção permite inserir um novo formulário, para saber como
 inserir um novo formulário clique aqui.
 2. Excel – Permite exportar os formulários para uma planilha em Excel conforme
@@ -341,7 +368,9 @@ formulário.
 9. Copiar – Essa opção permite copiar determinado formulário, sendo assim
 duplicando o mesmo, porém no momento essa função se encontra
 desabilitada.
+
 ## Inserir um formulário
+
 Após clicar na opção inserir será aberta uma nova tela para inserir os dados do
 formulário que será criado, nessa tela se encontra um campo Nome na qual deve ser
 informado um nome para esse formulário e um campo Código no qual deve ser
@@ -350,8 +379,10 @@ nome, mas é possível mudá-lo.
 Após informar o nome e o código clique em confirmar para criar o formulário, exemplo:
 Após o formulário ser criado você pode acessar a tela de versões seguindo a seguinte
 etapa:
-1. Clique na opção versões para ser redirecionado para a tela de versões.
+1. Selecione a opção **versões** para ser redirecionado para a tela de versões.
+
 ## Versão do formulário
+
 A tela de versão é o local onde permite você criar diversos modelos de formulários
 para que um desses modelos seja executado dentro de uma determinada atividade do
 processo, dentro da tela de versão é possível realizar alguma
@@ -380,7 +411,9 @@ clique em Importar, selecione o arquivo e confirme para que seja importada a
 versão desejada.
 9. É possível também salvar uma versão do formulário baixando ela, para isso
 você deve clicar em Exportar.
+
 ## Inserir versão do formulário
+
 Ao clicar nessa opção uma nova tela será aberta permitindo inserir algumas
 informações gerais da versão do formulário, como por exemplo:
 1. Qual tabela ele vai se basear.
@@ -388,7 +421,9 @@ informações gerais da versão do formulário, como por exemplo:
 3. Tipo de formulário se é interno (que se encontra dentro do sistema) ou externo
 (necessário informar URL do formulário externo).
 4. Confirmar para inserir versão de formulário.
+
 ## Modificar informações gerais da versão do formulário
+
 Ao clicar nessa opção uma nova tela será aberta permitindo alterar algumas
 informações gerais da versão do formulário, como por exemplo:
 5. Qual tabela ele vai se basear.
@@ -396,7 +431,9 @@ informações gerais da versão do formulário, como por exemplo:
 7. Tipo de formulário se é interno (que se encontra dentro do sistema) ou externo
 (necessário informar URL do formulário externo).
 8. Confirmar e salvar alterações.
+
 ## Editar versão do formulário
+
 Nessa tela é onde será criado o formulário para que o usuário consiga interagir com o
 sistema, além de adicionar campos dentro do formulário é possível também definir
 funções para alterar o funcionamento de determinados campos.
@@ -420,10 +457,14 @@ formulário.
 10. Anexos: Após clicar nessa opção uma aba será aberto com as opções de
 adicionar arquivos, iniciar um upload ou cancelar upload.
 11. Confirmar e salvar versão do formulário.
+
 ## Adicionar campo no formulário
+
 Após clicar na opção Adicionar campo será aberta uma nova tela com duas abas,
 uma aba geral e outra de eventos.
+
 ### GERAL
+
 Na aba geral é onde você deve informar obrigatoriamente a coluna e o nome
 do campo, os demais campos presentes nessa tela você só vai preenchê-los
 conforme a sua necessidade de funcionamento do campo.
@@ -497,7 +538,9 @@ Abaixo: Move o campo para baixo, trocando sua posição com o campo/grid
 que se encontra abaixo dele.
 Mover: Usada para definir em qual posição será movida o campo.
 Excluir o campo.
+
 ### Eventos
+
 Na aba de eventos você pode adicionar uma determinada função que será
 executada após o usuário clicar no campo e sair dele, algumas funções e
 variáveis se encontra ao lado direito da tela para facilitar no desenvolvimento de
@@ -547,9 +590,12 @@ faça todos os campos presentes no formulário ficarem invisíveis.
 faça todos os campos presentes no formulário ficarem desabilitados para
 edição, sendo assim ficará somente para leitura.
 9. Confirmar e salvar propriedades do campo.
-Adicionar grid no formulário
+
+## Adicionar grid no formulário
+
 Após você ter clicado no botão de adicionar grid na tela de formulários, será aberta
 uma tela com os seguintes campos para você preencher:
+
 1. Tabela: Esse campo você deve selecionar uma tabela em que a grid irá se
 basear.
 2. Nome da grid que está sendo criada.
@@ -557,8 +603,10 @@ basear.
 4. Obrigatório: Quando marcada essa opção significa que na hora da execução
 do formulário a grid deve conter algum valor inserido dentro dela.
 5. Confirmar e adicionar grid.
+
 Após criar a grid ela irá aparecer no formulário com um botão permitindo
-adicionar campo e um menu ao lado direito com algumas opções.
+adicionar campo e um menu ao lado direito com algumas opções:
+
 1. Adicionar campo: Para saber como adicionar um campo clique aqui.
 2. Propriedades: Para saber como alterar as propriedades da grid clique aqui.
 Acima: Move a grid para cima, trocando sua posição com o campo/grid que se
@@ -567,11 +615,15 @@ Abaixo: Move a grid para baixo, trocando sua posição com o campo/grid que
 se encontra abaixo dela.
 Mover: Usada para definir em qual posição será movida a grid.
 Excluir a grid.
-Propriedades da Grid
+
+## Propriedades da Grid
+
 Nas propriedades é possível alterar o Nome e o Código que você definiu na grid
 quando estava criando ela, a opção de obrigatório permite você decidir se deverá ser
 inserido obrigatoriamente algum valor dentro da grid ou não.
-Propriedades do formulário
+
+## Propriedades do formulário
+
 Na tela de propriedades você pode adicionar uma determinada função que será
 executada no mesmo momento em que o formulário for executado, também é
 possível criar uma determinada função para chamá-la nos eventos de um

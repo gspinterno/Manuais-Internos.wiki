@@ -14,7 +14,7 @@ Após clicar na opção Domínios uma tela será aberta conforme a imagem abaixo
 
 Dentro dessa tela se encontra seis opções na qual o usuário pode interagir, seja para criar um domínio, exportar para uma planilha ou para um arquivo PDF, realizar alguma consulta de domínios através da aba de filtros e editar ou excluir determinado domínio.<br/>
 
-1. Inserir – Essa opção permite inserir um novo domínio, para saber como inserir um novo domínio clique aqui.<br/>
+1. Inserir – Essa opção permite inserir um novo domínio.<br/>
 2. Excel – Exporta os domínios para uma planilha em Excel conforme se encontram na grid da tela.<br/>
 3. PDF – Exporta os domínios para um arquivo PDF conforme se encontram na grid da tela.<br/>
 4. Filtrar – Local onde é possível realizar a busca de determinado domínio descrevendo informações dele como no caso o nome.<br/>

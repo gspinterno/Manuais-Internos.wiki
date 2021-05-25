@@ -61,7 +61,7 @@ Esse tipo de dado é usado quando o campo que será inserido no formulário rece
 6. Somente leitura: Após marcar essa opção os campos do formulário que usarem esse domínio serão apenas visíveis para o usuário sem permitir que ele consiga inserir ou alterar algum valor dentro do mesmo.<br/>
 7. Confirmar e salvar domínio.<br/>
 
-![7.png](https://i.postimg.cc/fLfXb2Cz/7.png)]
+![7.png](https://i.postimg.cc/fLfXb2Cz/7.png)
 
 ### TIPO DE DADO TEXTO
 Esse tipo de dado é usado quando o campo que será inserido no formulário receba algum valor no formato de texto.
@@ -299,18 +299,28 @@ permitir que ele consiga inserir ou alterar algum valor dentro do mesmo.
 
 ### TIPO DE DADO IPTU
 
+O campo de IPTU contém uma máscara intrínseca limitando-o a 18 dígitos e
+mostrará um prompt para busca de número de IPTU, caso o preenchedor do
+formulário seja um servidor público (ou administrador do sistema), similar à
+criação de processo genérica.
+
 ![Tipo-Dado-IPTU.png](https://i.postimg.cc/Sx5KS8zt/Tipo-Dado-IPTU.png)
 
 ### TIPO DE DADO CMC
+
+O campo de CMC terá um prompt com a mesma funcionalidade do campo de IPTU e regras
+de visualização, sendo sua máscara de 6 dígitos.
 
 ![Tipo-Dado-CMC.png](https://i.postimg.cc/CLc129M0/Tipo-Dado-CMC.png)
 
 ### TIPO DE DADO INCRA
 
+O campo Incra tem somente uma máscara de 13 dígitos, sem prompt adicional.
+
 ![Tipo-Dado-Incra.png](https://i.postimg.cc/cL6HGT6n/Tipo-Dado-Incra.png)
 
 
-## Tabelas
+## TABELAS
 
 Uma tabela é um conjunto de dados dispostos em número infinito de colunas e
 número ilimitado de linhas, ela é usada dentro de um formulário dinâmico para que
@@ -336,8 +346,7 @@ criar uma tabela, inserir uma coluna, exportar para uma planilha ou para um arqu
 PDF, realizar alguma consulta de tabela através da aba de filtros e editar ou excluir
 determinada tabela.
 
-1. Inserir – Essa opção permite inserir uma nova tabela, para saber como inserir
-uma nova tabela clique aqui.
+1. Inserir – Essa opção permite inserir uma nova tabela.
 2. Excel – Permite exportar as tabelas para uma planilha em Excel conforme se
 encontram na grid da tela.
 3. PDF – Permite exportar as tabelas para um arquivo PDF conforme se
@@ -356,7 +365,7 @@ colunas.
 
 ![25.png](https://i.postimg.cc/4yM34VD4/25.png)
 
-## Inserir uma nova Tabela
+## INSERIR UMA NOVA TABELA
 
 Após clicar na opção inserir será aberta uma nova tela para inserir os dados da tabela
 que será criada, nessa tela se encontra um campo Nome na qual deve ser informado
@@ -374,7 +383,7 @@ etapa:
 
 ![27.png](https://i.postimg.cc/vmdc67cc/27.png)
 
-## Colunas
+## COLUNAS
 
 As colunas são consideradas os campos da tabela, elas caracterizam os tipos de
 dados que deverão constar na tabela.
@@ -398,7 +407,7 @@ dela.
 
 ![28.png](https://i.postimg.cc/FRTRq2GL/28.png)
 
-## Inserir uma nova coluna
+## INSERIR UMA NOVA COLUNA
 
 Após clicar na opção inserir será aberta uma nova tela para inserir os dados da coluna
 que será criada, possuindo então três campos para que sejam preenchidos:
@@ -413,7 +422,7 @@ coluna.
 
 ![29.png](https://i.postimg.cc/L5hXMN00/29.png)
 
-## Formulário
+## FORMULÁRIO
 
 Depois de criar domínios, tabelas e colunas é que você conseguirá criar formulários, um formulário é um documento pré-impresso onde são preenchidos os dados e informações nos campos presentes na tela, esses dados preenchidos permitem a formalização das comunicações, o registro e o controle das atividades das organizações.
 
@@ -451,7 +460,7 @@ desabilitada.
 
 ![32.png](https://i.postimg.cc/TwNdQnYj/32.png)
 
-## Inserir um formulário
+## INSERIR UM FORMULÁRIO
 
 Após clicar na opção inserir será aberta uma nova tela para inserir os dados do formulário que será criado, nessa tela se encontra um campo Nome na qual deve ser informado um nome para esse formulário e um campo Código no qual deve ser informado o código do formulário, por padrão o código do formulário se baseia no nome, mas é possível mudá-lo.
 
@@ -464,7 +473,7 @@ Após o formulário ser criado você pode acessar a tela de versões seguindo a 
 
 ![34.png](https://i.postimg.cc/CxbKYZmY/34.png)
 
-## Versão do formulário
+## VERSÃO DO FORMULÁRIO
 
 A tela de versão é o local onde permite você criar diversos modelos de formulários para que um desses modelos seja executado dentro de uma determinada atividade do processo.
 
@@ -492,7 +501,7 @@ você deve clicar em Exportar.
 
 ![35.png](https://i.postimg.cc/hGrPzHk5/35.png)
 
-## Inserir versão do formulário
+## INSERIR VERSÃO DO FORMULÁRIO
 
 Ao clicar nessa opção uma nova tela será aberta permitindo inserir algumas informações gerais da versão do formulário, como por exemplo:
 1. Qual tabela ele vai se basear.
@@ -503,7 +512,7 @@ Ao clicar nessa opção uma nova tela será aberta permitindo inserir algumas in
 
 ![36.png](https://i.postimg.cc/g0d20YTh/36.png)
 
-## Editar versão do formulário
+## EDITAR VERSÃO DO FORMULÁRIO
 
 Nessa tela é onde será criado o formulário para que o usuário consiga interagir com o sistema, além de adicionar campos dentro do formulário é possível também definir funções para alterar o funcionamento de determinados campos.
 
@@ -526,7 +535,7 @@ adicionar arquivos, iniciar um upload ou cancelar upload.
 
 ![37.png](https://i.postimg.cc/brGz5ds7/37.png)
 
-## Adicionar campo no formulário
+## ADICIONAR CAMPO NO FORMULÁRIO
 
 Após clicar na opção Adicionar campo será aberta uma nova tela com duas abas,
 uma aba geral e outra de eventos.
@@ -659,7 +668,7 @@ Isto era útil quando o processo de correspondência era com um formulário din�
 
 ***
 
-### Eventos
+### EVENTOS
 
 Na aba de eventos você pode adicionar uma determinada função que será executada após o usuário clicar no campo e sair dele, algumas funções e
 variáveis se encontra ao lado direito da tela para facilitar no desenvolvimento de alguma função, é possível realizar outras funções dês de que seja escrita em Java script.
@@ -698,7 +707,7 @@ campo, dentro desse menu se encontra as seguintes opções:
 * Mover: Usada para definir em qual posição será movida o campo.
 * Excluir o campo.
 
-## Adicionar grid no formulário
+## ADICIONAR GRID NO FORMULÁRIO
 
 Após você ter clicado no botão de adicionar grid na tela de formulários, será aberta
 uma tela com os seguintes campos para você preencher:
@@ -727,7 +736,7 @@ se encontra abaixo dela.
 
 ![41.png](https://i.postimg.cc/ncDFYj87/41.png)
 
-## Propriedades da Grid
+## PROPRIEDADES DA GRID
 
 Nas propriedades é possível alterar o Nome e o Código que você definiu na grid
 quando estava criando ela, a opção de obrigatório permite você decidir se deverá ser
@@ -735,7 +744,7 @@ inserido obrigatoriamente algum valor dentro da grid ou não.
 
 ![42.png](https://i.postimg.cc/zDMDgwQ8/42.png)
 
-## Propriedades do formulário
+## PROPRIEDADES DO FORMULÁRIO
 
 Na tela de propriedades você pode adicionar uma determinada função que será
 executada no mesmo momento em que o formulário for executado, também é

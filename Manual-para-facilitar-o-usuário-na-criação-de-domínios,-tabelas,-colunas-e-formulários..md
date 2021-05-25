@@ -1,4 +1,5 @@
-O intuito desse manual é facilitar o desenvolvimento de domínios, tabelas, colunas e formulários.
+## O intuito desse manual é facilitar o desenvolvimento de domínios, tabelas, colunas e formulários.
+
 ## DOMÍNIO
 Criar um domínio é o primeiro passo que deve ser realizado antes de ser criado um formulário, sendo assim ele deve ser definido como uma base do que será aceito dentro do campo inserido em determinado formulário.<br/>
 
@@ -525,31 +526,125 @@ conforme a sua necessidade de funcionamento do campo.
 Se você está adicionando um campo dentro de uma grid, um campo a mais será visível nessa tela, que no caso seria um checkbox para saber se você
 deseja que o campo apareça ou não na grid.
 
-1. Coluna: Deve ser selecionada uma das colunas que foram criadas na tabela em que o formulário está sendo baseado.
+***
+
+1. Deve ser selecionado uma das colunas que foram criadas na tabela em que o formulário está sendo baseado.
+
+![38-Copia-1.png](https://i.postimg.cc/wMr8Qnnk/38-Copia-1.png)
+
+***
+
 2. Nome do campo que está sendo criado.
-3. Relevant data: É um tipo de variável que permite armazenar algum dado para ser usado em outra parte do processo.
-4. Relevant data é um vetor?: Essa opção deve ser marcada quando relevant data for armazenar mais de um valor.
-5. Relevant data para documento: Dentro desse campo deve ser informado o relevant data de fluxo, nesse caso vai gravar o ID do documento nesse relevant data.
-6. Meia linha: Você pode escolher se o campo vai ocupar um espaço de uma linha inteira ou apenas a metade.
-7. Somente leitura: Você pode escolher se o campo vai ficar desabilitado para o usuário inserir qualquer valor, sendo assim ele só vai poder ver o que está dentro desse campo sem que seja possível alterar.
-8. Obrigatório: Você pode escolher se o preenchimento do campo vai ser obrigatório ou não.
-9. Sigiloso: Quando essa opção está marcada o documento que for do tipo upload só irá abrir na pasta digital para a pessoa que possuir a permissão de abri-lo.
-10. Campo Count: - Dentro desse campo deve ser inserido o código do campo que se encontra dentro de uma grid, assim ele contará quantas vezes esse
+
+![38-Copia-2.png](https://i.postimg.cc/HWvgm7j7/38-Copia-2.png)
+
+***
+
+3. É um tipo de variável que permite armazenar algum dado para ser usado em outra parte do processo.
+
+![38-Copia-3.png](https://i.postimg.cc/QxRZ9GQ8/38-Copia-3.png)
+
+***
+
+4. Essa opção deve ser marcada quando relevant data for armazenar mais de um valor.
+
+![38-Copia-4.png](https://i.postimg.cc/gkwP2k6t/38-Copia-4.png)
+
+***
+
+5. Dentro desse campo deve ser informado o relevant data de fluxo, nesse caso vai gravar o ID do documento nesse relevant data.
+
+![38-Copia-5.png](https://i.postimg.cc/BnH92Ypx/38-Copia-5.png)
+
+***
+
+6. Você pode escolher se o campo vai ocupar um espaço de uma linha inteira ou apenas a metade.
+
+![38-Copia-6.png](https://i.postimg.cc/Jh8wxNYS/38-Copia-6.png)
+
+***
+
+7. Você pode escolher se o campo vai ficar desabilitado para o usuário inserir qualquer valor, sendo assim ele só vai poder ver o que está dentro desse campo sem que seja possível alterar.
+
+![38-Copia-7.png](https://i.postimg.cc/vB8JFQsz/38-Copia-7.png)
+
+***
+
+8. Você pode escolher se o preenchimento do campo vai ser obrigatório ou não.
+
+![38-Copia-8.png](https://i.postimg.cc/1tWLyLRZ/38-Copia-8.png)
+
+***
+
+9. Quando esta opção está marcada o documento que for do tipo upload só irá abrir na pasta digital para a pessoa que possuir a permissão de abri-lo.
+
+![38-Copia-9.png](https://i.postimg.cc/fyJ1yBkS/38-Copia-9.png)
+
+***
+
+10. Dentro desse campo deve ser inserido o código do campo que se encontra dentro de uma grid, assim ele contará quantas vezes esse
 campo foi inserido dentro da grid.
-11. Campo Sum: - Dentro desse campo deve ser inserido o código do campo que se encontra dentro de uma grid, assim ele irá somar os valores desse campo todas as vezes que o usuário inseriu dentro da grid.
-12. Ajuda: É possível deixar uma descrição de ajuda do que deve ser informado dentro do campo, facilitando então o preenchimento de quem estiver executando o formulário.
-13. Código externo: - Esse campo é o local onde deve ser informado um código de um campo de um formulário externo para que seja mapeado e gravado
+
+![38-Copia-10.png](https://i.postimg.cc/XqmmCdyH/38-Copia-10.png)
+
+***
+
+11. Dentro desse campo deve ser inserido o código do campo que se encontra dentro de uma grid, assim ele irá somar os valores desse campo todas as vezes que o usuário inseriu dentro da grid.
+
+![38-Copia-11.png](https://i.postimg.cc/mZ50Jf6Y/38-Copia-11.png)
+
+***
+
+12. É possível deixar uma descrição de ajuda do que deve ser informado dentro do campo, facilitando então o preenchimento de quem estiver executando o formulário.
+
+![38-Copia-12.png](https://i.postimg.cc/qM69db99/38-Copia-12.png)
+
+***
+
+13. Esse campo é o local onde deve ser informado um código de um campo de um formulário externo para que seja mapeado e gravado
 internamente, possibilitando então buscar as informações do formulário externo.
-14. Publicar: Essa opção é para publicar o documento na pasta digital caso o campo seja de upload.
-15. Formato hora: - Ao selecionar essa opção, qualquer valor que for inserido pelo usuário nesse campo irá receber o formato de hora, por exemplo, recebe 2.5 ele vai exibir 02:30.
-16. Não exibir id: Se o campo for de prompt, ele tem o campo para digitar o código e um texto do lado para mostrar a descrição. Se esse checkbox estiver marcado, o campo não vai aparecer, ou seja, o usuário tem que sempre apertar na lupa e procurar no prompt.<br/>
+
+![38-Copia-13.png](https://i.postimg.cc/2S4M1qjG/38-Copia-13.png)
+
+***
+
+14. Esta opção é para publicar o documento na pasta digital caso o campo seja de upload.
+
+![38-Copia-14.png](https://i.postimg.cc/TPfSgRp6/38-Copia-14.png)
+
+***
+
+15. Ao selecionar esta opção, qualquer valor que for inserido pelo usuário nesse campo irá receber o formato de hora, por exemplo, recebe 2.5 ele vai exibir 02:30.
+
+![38-Copia-15.png](https://i.postimg.cc/bvg5RKt2/38-Copia-15.png)
+
+***
+
+16. Se o campo for de prompt, ele tem o campo para digitar o código e um texto do lado para mostrar a descrição. Se esse checkbox estiver marcado, o campo não vai aparecer, ou seja, o usuário tem que sempre apertar na lupa e procurar no prompt.<br/>
 A utilidade dessa opção é esconder códigos sensíveis, como por exemplo, um CPF.
-17. Não assinar: Todo documento que é feito upload é assinado digitalmente (um metadado no pdf), exceto quando esse checkbox está marcado.<br/>
+
+![38-Copia-16.png](https://i.postimg.cc/sX2NHwYH/38-Copia-16.png)
+
+***
+
+17. Todo documento que é feito upload é assinado digitalmente (um metadado no pdf), exceto quando esse checkbox está marcado.<br/>
 Isto era útil quando o processo de correspondência era com um formulário dinâmico, mas depois que mudou, nunca mais precisamos do campo.
-18. Modelo de documento: Permite selecionar um modelo de documento para quando o campo for do tipo upload apareça um link desse modelo definido para você baixar.
+
+![38-Copia-17.png](https://i.postimg.cc/G2SSWGzL/38-Copia-17.png)
+
+***
+
+18. Selecione um modelo de documento para quando o campo for do tipo upload apareça um link desse modelo definido para você baixar.
+
+![38-Copia-18.png](https://i.postimg.cc/PJgVxHB0/38-Copia-18.png)
+
+***
+
 19. Confirmar e salvar propriedades do campo.
 
-![38.png](https://i.postimg.cc/0yG9FTyy/38.png)
+![38-Copia-19.png](https://i.postimg.cc/7P5xfNFN/38-Copia-19.png)
+
+***
 
 ### Eventos
 

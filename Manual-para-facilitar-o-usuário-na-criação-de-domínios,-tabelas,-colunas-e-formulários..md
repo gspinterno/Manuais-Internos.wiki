@@ -294,7 +294,7 @@ que usarem esse domínio serão apenas visíveis para o usuário sem
 permitir que ele consiga inserir ou alterar algum valor dentro do mesmo.
 4. Confirmar e salvar domínio.
 
-![23.png](https://i.postimg.cc/d0mDR7yn/23.png)
+![Dom-Partes.png](https://i.postimg.cc/QNgGwTsD/Dom-Partes.png)
 
 ## Tabelas
 
@@ -311,11 +311,11 @@ sistema.
 
 1. Administrativo > 2. Formulários > 3. Tabelas
 
-![24.png](https://i.postimg.cc/fTtL2qdV/24.png)
+![23.png](https://i.postimg.cc/d0mDR7yn/23.png)
 
 Após clicar na opção Tabelas uma tela será aberta conforme a imagem abaixo:
 
-![25.png](https://i.postimg.cc/4yM34VD4/25.png)
+![24.png](https://i.postimg.cc/fTtL2qdV/24.png)
 
 Dentro dessa tela se encontra sete opções na qual o usuário pode interagir, seja para
 criar uma tabela, inserir uma coluna, exportar para uma planilha ou para um arquivo
@@ -340,7 +340,7 @@ dela.
 7. Colunas – Clicando nessa opção você será redirecionado para a tela de
 colunas.
 
-![26.png](https://i.postimg.cc/j5x2Ms6T/26.png)
+![25.png](https://i.postimg.cc/4yM34VD4/25.png)
 
 ## Inserir uma nova Tabela
 
@@ -351,14 +351,14 @@ da tabela, por padrão o código da tabela se baseia no nome, mas é possível m
 
 Após informar o nome e o código clique em confirmar para criar a tabela, exemplo:
 
-![27.png](https://i.postimg.cc/vmdc67cc/27.png)
+![26.png](https://i.postimg.cc/j5x2Ms6T/26.png)
 
 Após a tabela ser criada você pode acessar a tela de colunas seguindo a seguinte
 etapa:
 
 1. Selecione a opção **colunas** para ser redirecionado para a tela de colunas.
 
-![28.png](https://i.postimg.cc/FRTRq2GL/28.png)
+![27.png](https://i.postimg.cc/vmdc67cc/27.png)
 
 ## Colunas
 
@@ -382,7 +382,7 @@ necessário clicar no ícone com o formato de um X, uma nova tela será aberta
 informando os dados dessa coluna e pedindo para você confirmar a exclusão
 dela.
 
-![29.png](https://i.postimg.cc/L5hXMN00/29.png)
+![28.png](https://i.postimg.cc/FRTRq2GL/28.png)
 
 ## Inserir uma nova coluna
 
@@ -397,7 +397,7 @@ Exemplo: Nome: Teste / Código: TESTE.
 4. Após informar o nome, o domínio e o código clique em confirmar para criar a
 coluna.
 
-![30.png](https://i.postimg.cc/L405VFJd/30.png)
+![29.png](https://i.postimg.cc/L5hXMN00/29.png)
 
 ## Formulário
 
@@ -406,11 +406,11 @@ Depois de criar domínios, tabelas e colunas é que você conseguirá criar form
 Para acessar a tela de formulários você deve seguir os seguintes passos representados na foto ao lado em que se encontra o menu, ele também é encontrado no canto esquerdo da tela do sistema.
 1. Administrativo > 2. Formulários > 3. Formulários
 
-![31.png](https://i.postimg.cc/pTLVDsxX/31.png)
+![30.png](https://i.postimg.cc/L405VFJd/30.png)
 
 Após clicar na opção Formulários uma tela será aberta conforme a imagem abaixo: 
 
-![32.png](https://i.postimg.cc/TwNdQnYj/32.png)
+![31.png](https://i.postimg.cc/pTLVDsxX/31.png)
 
 Dentro dessa tela se encontra nove opções na qual o usuário pode interagir, seja para criar um formulário, exportar para uma planilha ou para um arquivo PDF, importar algum formulário, realizar alguma consulta de formulários através da aba de filtros, editar ou excluir determinado formulário, verificar as versões e até mesmo copiar determinado formulário.
 
@@ -435,7 +435,7 @@ formulário.
 duplicando o mesmo, porém no momento essa função se encontra
 desabilitada.
 
-![33.png](https://i.postimg.cc/kX05kNNf/33.png)
+![32.png](https://i.postimg.cc/TwNdQnYj/32.png)
 
 ## Inserir um formulário
 
@@ -443,12 +443,12 @@ Após clicar na opção inserir será aberta uma nova tela para inserir os dados
 
 Após informar o nome e o código clique em confirmar para criar o formulário, exemplo:
 
-![34.png](https://i.postimg.cc/CxbKYZmY/34.png)
+![33.png](https://i.postimg.cc/kX05kNNf/33.png)
 
 Após o formulário ser criado você pode acessar a tela de versões seguindo a seguinte etapa:
 1. Selecione a opção **versões** para ser redirecionado para a tela de versões.
 
-![35.png](https://i.postimg.cc/hGrPzHk5/35.png)
+![34.png](https://i.postimg.cc/CxbKYZmY/34.png)
 
 ## Versão do formulário
 
@@ -476,7 +476,7 @@ versão desejada.
 9. É possível também salvar uma versão do formulário baixando ela, para isso
 você deve clicar em Exportar.
 
-![36.png](https://i.postimg.cc/g0d20YTh/36.png)
+![35.png](https://i.postimg.cc/hGrPzHk5/35.png)
 
 ## Inserir versão do formulário
 
@@ -487,7 +487,7 @@ Ao clicar nessa opção uma nova tela será aberta permitindo inserir algumas in
 (necessário informar URL do formulário externo).
 4. Confirmar para inserir versão de formulário.
 
-![37.png](https://i.postimg.cc/brGz5ds7/37.png)
+![36.png](https://i.postimg.cc/g0d20YTh/36.png)
 
 ## Modificar informações gerais da versão do formulário
 
@@ -497,7 +497,7 @@ Ao clicar nessa opção uma nova tela será aberta permitindo alterar algumas in
 3. Tipo de formulário se é interno (que se encontra dentro do sistema) ou externo (necessário informar URL do formulário externo).
 4. Confirmar e salvar alterações.
 
-![38.png](https://i.postimg.cc/0yG9FTyy/38.png)
+![37.png](https://i.postimg.cc/brGz5ds7/37.png)
 
 ## Editar versão do formulário
 
@@ -520,7 +520,7 @@ adicionar campos em abas separadas.
 adicionar arquivos, iniciar um upload ou cancelar upload.
 11. Confirmar e salvar versão do formulário.
 
-![39.png](https://i.postimg.cc/3xQKL87q/39.png)
+[![Modificar-Info-Geral-Vers-Form.png](https://i.postimg.cc/7Yysvs9t/Modificar-Info-Geral-Vers-Form.png)](https://postimg.cc/kDfFKykW)
 
 ## Adicionar campo no formulário
 
@@ -559,73 +559,46 @@ Isto era útil quando o processo de correspondência era com um formulário din�
 18. Modelo de documento: Permite selecionar um modelo de documento para quando o campo for do tipo upload apareça um link desse modelo definido para você baixar.
 19. Confirmar e salvar propriedades do campo.
 
-
-
-Após criar o campo ele irá aparecer no formulário com um menu de opções ao lado do
-campo, dentro desse menu se encontra as seguintes opções:
-Propriedades: Ao clicar nessa opção você será redirecionado para uma tela
-na qual permite realizar as alterações dos dados que você inseriu no momento
-em que criou campo.
-Script: Quando selecionado essa opção, será aberta a tela de eventos do
-campo.
-Acima: Move o campo para cima, trocando sua posição com o campo/grid que
-se encontra acima dele.
-Abaixo: Move o campo para baixo, trocando sua posição com o campo/grid
-que se encontra abaixo dele.
-Mover: Usada para definir em qual posição será movida o campo.
-Excluir o campo.
+![38.png](https://i.postimg.cc/0yG9FTyy/38.png)
 
 ### Eventos
 
-Na aba de eventos você pode adicionar uma determinada função que será
-executada após o usuário clicar no campo e sair dele, algumas funções e
-variáveis se encontra ao lado direito da tela para facilitar no desenvolvimento de
-alguma função, é possível realizar outras funções dês de que seja escrita em
-Java script.
+Na aba de eventos você pode adicionar uma determinada função que será executada após o usuário clicar no campo e sair dele, algumas funções e
+variáveis se encontra ao lado direito da tela para facilitar no desenvolvimento de alguma função, é possível realizar outras funções dês de que seja escrita em Java script.
+
 1. Dentro dessa tela é o local que você deve escrever a função Java script para
 que ela então tenha funcionamento.
-2. Variáveis: Nas variáveis se encontram o código dos campos presentes no
-formulário, esses códigos se encontram entre @@, elas são usadas dentro de
-funções em que sejam relacionadas a elas, por exemplo:
-Supondo que você queira deixar o campo Nome invisível, para isso eu você
-deve ir ns funções javascript e procurar a função que permita deixar o campo
-invisível:
-setInvisible(@NOME@);
-A função acima fará com que o campo Nome fique invisível após o usuário
-passar pelo campo e sair dele, o campo ficará invisível porque a função está
-pegando à variável que se refere ao código do campo presente no formulário.
-3. Funções javascript: As funções de javascript são um conjunto de instruções
-que executa uma tarefa ou calcula um valor, dentro dessa opção se encontra
-algumas funções que foram gravadas dentro do sistema para facilitar o usuário
-a realizar funções básicas dentro do sistema, como deixar um campo invisível,
-visível, habilitado, desabilitado, etc.
-4. Funções de banco de dados: Dentro dessa opção se encontra algumas
-funções que foram incluídas dentro do sistema para facilitar o usuário a realizar
-a busca de algum valor que se encontra somente no banco de dados, um
-exemplo dessas funções seria:
-consumeDB('BUSCARSERVIDORRH');
-A função acima busca as informações do servidor conforme o seu cadastro na
-gestão de recursos humanos (RH).
-5. Funções de WebService: Dentro dessa opção se encontra algumas funções
-que foram incluídas dentro do sistema para facilitar o usuário a realizar a busca
-de algum valor que se encontra em outros sistemas, um exemplo dessas
-funções seria:
-consumeWS('CONSULTACEP');
-A função acima busca os dados do endereço relacionado ao CEP que foi
-inserido dentro do campo.
-6. Constantes: As constantes são valores fixos determinados no sistema para
-facilitar o usuário a obter a informação de algum valor usando uma função
-javascript, exemplo:
-setValue(@NOME@,USERNAME);
-A função acima está setando dentro do campo Nome o valor que se encontra
-na constante USERNAME, as constantes possui os dados da do usuário em
+2. Variáveis: Nas variáveis se encontram o código dos campos presentes no formulário, esses códigos se encontram entre @@, elas são usadas dentro de funções em que sejam relacionadas a elas, por exemplo:<br/>
+Supondo que você queira deixar o campo Nome invisível, para isso eu você deve ir nas funções javascript e procurar a função que permita deixar o campo invisível:<br/>
+setInvisible(@NOME@);<br/>
+A função acima fará com que o campo Nome fique invisível após o usuário passar pelo campo e sair dele, o campo ficará invisível porque a função está pegando à variável que se refere ao código do campo presente no formulário.
+3. Funções javascript: As funções de javascript são um conjunto de instruções que executa uma tarefa ou calcula um valor, dentro dessa opção se encontra algumas funções que foram gravadas dentro do sistema para facilitar o usuário a realizar funções básicas dentro do sistema, como deixar um campo invisível, visível, habilitado, desabilitado, etc.
+4. Funções de banco de dados: Dentro dessa opção se encontra algumas funções que foram incluídas dentro do sistema para facilitar o usuário a realizar a busca de algum valor que se encontra somente no banco de dados, um exemplo dessas funções seria:<br/>
+consumeDB('BUSCARSERVIDORRH');<br/>
+A função acima busca as informações do servidor conforme o seu cadastro na gestão de recursos humanos (RH).
+5. Funções de WebService: Dentro dessa opção se encontra algumas funções que foram incluídas dentro do sistema para facilitar o usuário a realizar a busca de algum valor que se encontra em outros sistemas, um exemplo dessas funções seria:<br/>
+consumeWS('CONSULTACEP');<br/>
+A função acima busca os dados do endereço relacionado ao CEP que foi inserido dentro do campo.
+6. Constantes: As constantes são valores fixos determinados no sistema para facilitar o usuário a obter a informação de algum valor usando uma função javascript, exemplo: <br/>
+setValue(@NOME@,USERNAME);<br/>
+A função acima está setando dentro do campo Nome o valor que se encontra na constante USERNAME, as constantes possui os dados da do usuário em
 que executa o formulário.
-7. Gerar Invisible: Quando clicado nesse botão será realizado uma função que
-faça todos os campos presentes no formulário ficarem invisíveis.
-8. Gerar Disabled: Quando clicado nesse botão será realizado uma função que
-faça todos os campos presentes no formulário ficarem desabilitados para
+7. Gerar Invisible: Quando clicado nesse botão será realizado uma função que faça todos os campos presentes no formulário ficarem invisíveis.
+8. Gerar Disabled: Quando clicado nesse botão será realizado uma função que faça todos os campos presentes no formulário ficarem desabilitados para
 edição, sendo assim ficará somente para leitura.
 9. Confirmar e salvar propriedades do campo.
+
+![39.png](https://i.postimg.cc/3xQKL87q/39.png)
+
+Após criar o campo ele irá aparecer no formulário com um menu de opções ao lado do
+campo, dentro desse menu se encontra as seguintes opções:
+
+* Propriedades: Ao clicar nessa opção você será redirecionado para uma tela na qual permite realizar as alterações dos dados que você inseriu no momento em que criou campo.
+* Script: Quando selecionado essa opção, será aberta a tela de eventos do campo.
+* Acima: Move o campo para cima, trocando sua posição com o campo/grid que se encontra acima dele.
+* Abaixo: Move o campo para baixo, trocando sua posição com o campo/grid que se encontra abaixo dele.
+* Mover: Usada para definir em qual posição será movida o campo.
+* Excluir o campo.
 
 ## Adicionar grid no formulário
 

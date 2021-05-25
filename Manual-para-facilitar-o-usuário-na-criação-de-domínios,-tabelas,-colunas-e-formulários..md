@@ -489,16 +489,6 @@ Ao clicar nessa opção uma nova tela será aberta permitindo inserir algumas in
 
 ![36.png](https://i.postimg.cc/g0d20YTh/36.png)
 
-## Modificar informações gerais da versão do formulário
-
-Ao clicar nessa opção uma nova tela será aberta permitindo alterar algumas informações gerais da versão do formulário, como por exemplo:
-1. Tabela que será usada como base para esse formulário.
-2. Código da versão do formulário.
-3. Tipo de formulário se é interno (que se encontra dentro do sistema) ou externo (necessário informar URL do formulário externo).
-4. Confirmar e salvar alterações.
-
-![37.png](https://i.postimg.cc/brGz5ds7/37.png)
-
 ## Editar versão do formulário
 
 Nessa tela é onde será criado o formulário para que o usuário consiga interagir com o sistema, além de adicionar campos dentro do formulário é possível também definir funções para alterar o funcionamento de determinados campos.
@@ -520,7 +510,7 @@ adicionar campos em abas separadas.
 adicionar arquivos, iniciar um upload ou cancelar upload.
 11. Confirmar e salvar versão do formulário.
 
-[![Modificar-Info-Geral-Vers-Form.png](https://i.postimg.cc/7Yysvs9t/Modificar-Info-Geral-Vers-Form.png)](https://postimg.cc/kDfFKykW)
+![37.png](https://i.postimg.cc/brGz5ds7/37.png)
 
 ## Adicionar campo no formulário
 

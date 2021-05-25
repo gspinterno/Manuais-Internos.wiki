@@ -698,23 +698,29 @@ basear.
 do formulário a grid deve conter algum valor inserido dentro dela.
 5. Confirmar e adicionar grid.
 
+![40.png](https://i.postimg.cc/90vWHV9r/40.png)
+
 Após criar a grid ela irá aparecer no formulário com um botão permitindo
 adicionar campo e um menu ao lado direito com algumas opções:
 
 1. Adicionar campo: Para saber como adicionar um campo clique aqui.
 2. Propriedades: Para saber como alterar as propriedades da grid clique aqui.
-Acima: Move a grid para cima, trocando sua posição com o campo/grid que se
+* Acima: Move a grid para cima, trocando sua posição com o campo/grid que se
 encontra acima dela.
-Abaixo: Move a grid para baixo, trocando sua posição com o campo/grid que
+* Abaixo: Move a grid para baixo, trocando sua posição com o campo/grid que
 se encontra abaixo dela.
-Mover: Usada para definir em qual posição será movida a grid.
-Excluir a grid.
+* Mover: Usada para definir em qual posição será movida a grid.
+* Excluir a grid.
+
+![41.png](https://i.postimg.cc/ncDFYj87/41.png)
 
 ## Propriedades da Grid
 
 Nas propriedades é possível alterar o Nome e o Código que você definiu na grid
 quando estava criando ela, a opção de obrigatório permite você decidir se deverá ser
 inserido obrigatoriamente algum valor dentro da grid ou não.
+
+![42.png](https://i.postimg.cc/zDMDgwQ8/42.png)
 
 ## Propriedades do formulário
 
@@ -724,6 +730,7 @@ possível criar uma determinada função para chamá-la nos eventos de um
 determinado campo, algumas funções e variáveis se encontra ao lado direito da
 tela para facilitar no desenvolvimento de alguma função, é possível realizar
 outras funções dês de que seja escrita em Java script.
+
 1. Dentro dessa tela é o local que você deve escrever a função Java script para
 que ela então tenha funcionamento.
 2. Variáveis: Nas variáveis se encontram o código dos campos presentes no
@@ -731,12 +738,12 @@ formulário, esses códigos se encontram entre @@, elas são usadas dentro de
 funções em que sejam relacionadas a elas, por exemplo:
 Supondo que você queira deixar o campo Nome invisível, para isso você deverá
 ir nas funções javascript e procurar a função que permita deixar o campo
-invisível:
-setInvisible(@NOME@);
+invisível:<br/>
+setInvisible(@NOME@);<br/>
 A função acima fará com que o campo Nome fique invisível após a execução do
 formulário, sendo assim ele nem se quer irá aparecer na tela, o campo ficará
 invisível porque a função está pegando à variável que se refere ao código do
-campo presente no formulário.
+campo presente no formulário.<br/>
 3. Funções javascript: As funções de javascript são um conjunto de instruções
 que executa uma tarefa ou calcula um valor, dentro dessa opção se encontra
 algumas funções que foram gravadas dentro do sistema para facilitar o usuário
@@ -745,24 +752,24 @@ visível, habilitado, desabilitado, etc.
 4. Funções de banco de dados: Dentro dessa opção se encontra algumas
 funções que foram incluídas dentro do sistema para facilitar o usuário a realizar
 a busca de algum valor que se encontra somente no banco de dados, um
-exemplo dessas funções seria:
-consumeDB('BUSCARSERVIDORRH');
+exemplo dessas funções seria:<br/>
+consumeDB('BUSCARSERVIDORRH');<br/>
 A função acima busca as informações do servidor conforme o seu cadastro na
-gestão de recursos humanos (RH).
+gestão de recursos humanos (RH).<br/>
 5. Funções de WebService: Dentro dessa opção se encontra algumas funções
 que foram incluídas dentro do sistema para facilitar o usuário a realizar a busca
 de algum valor que se encontra em outros sistemas, um exemplo dessas
-funções seria:
-consumeWS('CONSULTACEP');
+funções seria:<br/>
+consumeWS('CONSULTACEP');<br/>
 A função acima busca os dados do endereço relacionado ao CEP que foi
-inserido dentro do campo.
+inserido dentro do campo.<br/>
 6. Constantes: As constantes são valores fixos determinados no sistema para
 facilitar o usuário a obter a informação de algum valor usando uma função
-javascript, exemplo:
-setValue(@NOME@,USERNAME);
+javascript, exemplo:<br/>
+setValue(@NOME@,USERNAME);<br/>
 A função acima está setando dentro do campo Nome o valor que se encontra
 na constante USERNAME, as constantes possui os dados da do usuário em
-que executa o formulário.
+que executa o formulário.<br/>
 7. Gerar Invisible: Quando clicado nesse botão será realizado uma função que
 faça todos os campos presentes no formulário ficarem invisíveis.
 8. Gerar Disabled: Quando clicado nesse botão será realizado uma função que
@@ -770,3 +777,5 @@ faça todos os campos presentes no formulário ficarem desabilitados para
 edição, sendo assim ficará somente para leitura.
 9. Outras funções: Dentro dessa aba é possível criar funções para que possam
 ser chamadas dentro dos eventos de um determinado campo.
+
+![44.png](https://i.postimg.cc/Pq2Tr1ZG/44.png)

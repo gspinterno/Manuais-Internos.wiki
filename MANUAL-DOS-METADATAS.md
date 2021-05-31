@@ -71,9 +71,7 @@ Na tela de despacho o combo será mostrado conforme a imagem abaixo:
 2. Lista de opções –Mesmo procedimento da Opção 1.
 3. Gravar opção em Relevant Data - Mesmo procedimento da Opção 1.
 4. Gravar descrição da opção em Relevant Data–Mesmo procedimento da Opção 1.
-5. Configurar habilitação da opção–Essa configuração permite definir quando a opção 2, 3 ou 4 será habilitada. 
-- Para manter o campo visível na tela sem nenhuma condição você deve selecionar a opção “Desabilitado”;
-- Caso você selecionar a opção “Habilitar quando opção...1/2/3” ou “Habilitado”, você deverá informar um valor válido para habilitar a opção.
+5. Configurar habilitação do combo de usuário – Configura qual combo será usado para teste de visibilidade do campo de usuário, por exemplo, se for selecionado “Habilitar quando opção 1”. isto significa que o combo de usuário só será exibido quando o combo de “Opção 1” for selecionado um valor válido configurado nos valores validos para habilitação.
  
 ![Opcao2-3-4-Config-Habilitacao.png](https://i.postimg.cc/1RjTjM7h/Opcao2-3-4-Config-Habilitacao.png)
 

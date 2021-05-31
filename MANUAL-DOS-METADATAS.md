@@ -71,7 +71,7 @@ Na tela de despacho o combo será mostrado conforme a imagem abaixo:
 2. Lista de opções –Mesmo procedimento da Opção 1.
 3. Gravar opção em Relevant Data - Mesmo procedimento da Opção 1.
 4. Gravar descrição da opção em Relevant Data–Mesmo procedimento da Opção 1.
-5. Configurar habilitação do combo de usuário – Configura qual combo será usado para teste de visibilidade do campo de usuário, por exemplo, se for selecionado “Habilitar quando opção 1”. isto significa que o combo de usuário só será exibido quando o combo de “Opção 1” for selecionado um valor válido configurado nos valores validos para habilitação.
+5. Configurar habilitação do combo – Configura qual combo será usado para teste de visibilidade do campo, por exemplo, se for selecionado “Habilitar quando opção 1”. Isto significa que o combo só será exibido quando o combo de “Opção 1” for selecionado um valor válido configurado nos valores validos para habilitação.
  
 ![Opcao2-3-4-Config-Habilitacao.png](https://i.postimg.cc/1RjTjM7h/Opcao2-3-4-Config-Habilitacao.png)
 
@@ -91,7 +91,7 @@ Na tela de despacho o combo será mostrado conforme a imagem abaixo:
  
 ![Comb-User-Filtro-UOs-Instancia.png](https://i.postimg.cc/W12HDKhZ/Comb-User-Filtro-UOs-Instancia.png)
 
-3. Configurar habilitação do combo de usuário– Configura qual campo de opção será usado para teste de visibilidade do campo de usuário, por exemplo, se for selecionado “Habilitar quando opção 1”, isto significa que o combo de usuário só será exibido quando o campo de “Opção 1” for selecionado um valor válido configurado nos valores validos para habilitação. 
+3. Configurar habilitação do combo de usuário – Configura qual campo de opção será usado para teste de visibilidade do campo de usuário, por exemplo, se for selecionado “Habilitar quando opção 1”, isto significa que o combo de usuário só será exibido quando o campo de “Opção 1” for selecionado um valor válido configurado nos valores validos para habilitação. <br/>
 Caso queira habilitar o combo de usuário para todas as “Opções” você deve selecionar “Habilitado”.
  
 ![Comb-User-Config-Habil.png](https://i.postimg.cc/DzwHNDhh/Comb-User-Config-Habil.png)
@@ -143,16 +143,24 @@ Uma nova tela será aberta conforme a imagem abaixo, nela será possível buscar
 ### Taxas da atividade
 1. Descrição da taxa– Nesse metadata deve ser informado qual será a descrição da taxa.
  
-2. Configurar habilitação do campo taxa - Essa configuração permite definir quando a opção 2, 3 ou 4 será habilitada. 
-- Para manter o campo visível na tela sem nenhuma condição você deve selecionar a opção “Desabilitado”;
-- Caso você selecionar a opção “Habilitar quando opção... 1/2/3” ou “Habilitado”, você deverá informar um valor válido para habilitar a opção. 
+
+
+2. Configurar habilitação do campo de taxa – Configura qual campo será usado para teste de visibilidade do campo de taxa, por exemplo, se for selecionado “Habilitar quando opção 1”. Isto significa que o campo de taxa só será exibido quando o combo de “Opção 1” for selecionado um valor válido configurado nos valores validos para habilitação.
  
+
+
 3. Valores válidos para habilitar Taxa - Dentro desse metadata você deve incluir quais são os valores válidos para habilitação de taxa, esse valor pode ser o código presente na lista de opções.
  
+
+
 4. Roles habilitadas para emissão da taxa–Aqui são configuradas as roles que poderão emitir taxa, fazendo com que um usuário sem a permissão de emitir taxa, não possa selecionar uma opção do combo de qualquer uma das opções (1, 2, 3 ou 4) e tampouco possam visualizar campo para selecionar taxas, até por que a opção de visibilidade não será disponibilizado para o usuário em questão.
  
+
+
 5. Relevant data para armazenar taxa selecionada – Neste metadata é possível selecionar qual será o relevant data que irá armazenar a taxa selecionada.
  
+
+
 6. Relevant data para armazenar fator taxa informado- Neste metadata é possível selecionar qual será o relevant data que irá armazenar o fator taxa informado.
 
  

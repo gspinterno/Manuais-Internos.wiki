@@ -143,32 +143,35 @@ Uma nova tela será aberta conforme a imagem abaixo, nela será possível buscar
 ### Taxas da atividade
 1. Descrição da taxa– Nesse metadata deve ser informado qual será a descrição da taxa.
  
-
+![Taxa-Descricao.png](https://i.postimg.cc/qBmsXvBj/Taxa-Descricao.png)
 
 2. Configurar habilitação do campo de taxa – Configura qual campo será usado para teste de visibilidade do campo de taxa, por exemplo, se for selecionado “Habilitar quando opção 1”. Isto significa que o campo de taxa só será exibido quando o combo de “Opção 1” for selecionado um valor válido configurado nos valores validos para habilitação.
  
-
+![Taxa-Config-Hab.png](https://i.postimg.cc/yxr0Vvpw/Taxa-Config-Hab.png)
 
 3. Valores válidos para habilitar Taxa - Dentro desse metadata você deve incluir quais são os valores válidos para habilitação de taxa, esse valor pode ser o código presente na lista de opções.
  
-
+![Taxa-Valores-Val-Hab.png](https://i.postimg.cc/tTq6WLLK/Taxa-Valores-Val-Hab.png)
 
 4. Roles habilitadas para emissão da taxa–Aqui são configuradas as roles que poderão emitir taxa, fazendo com que um usuário sem a permissão de emitir taxa, não possa selecionar uma opção do combo de qualquer uma das opções (1, 2, 3 ou 4) e tampouco possam visualizar campo para selecionar taxas, até por que a opção de visibilidade não será disponibilizado para o usuário em questão.
  
-
+![Taxa-Roles-Hab-Emissao.png](https://i.postimg.cc/YSwYq48q/Taxa-Roles-Hab-Emissao.png)
 
 5. Relevant data para armazenar taxa selecionada – Neste metadata é possível selecionar qual será o relevant data que irá armazenar a taxa selecionada.
  
-
+![Taxa-Rel-Dat-Armazenar-Selec.png](https://i.postimg.cc/9FKyKg79/Taxa-Rel-Dat-Armazenar-Selec.png)
 
 6. Relevant data para armazenar fator taxa informado- Neste metadata é possível selecionar qual será o relevant data que irá armazenar o fator taxa informado.
 
- 
+![Taxa-Rel-Dat-Armazenar-Fator-Inform.png](https://i.postimg.cc/zXVndYV5/Taxa-Rel-Dat-Armazenar-Fator-Inform.png)
+
 7. Relevant data para armazenar valor taxa calculado – Neste metadata é possível selecionar qual será o relevant data que irá armazenar o calculado da taxa.
 
+![Taxa-Rel-Dat-Armaz-Val-Calc.png](https://i.postimg.cc/Qd7c3gQy/Taxa-Rel-Dat-Armaz-Val-Calc.png)
 
 8. Valor da taxa informado pelo usuário: Habilita o usuário a informar por livre arbítrio o valor da taxa a ser emitida. 
 
+![Taxa-Val-Taxa-Informado-Pelo-User.png](https://i.postimg.cc/bvHbGzF0/Taxa-Val-Taxa-Informado-Pelo-User.png)
 
 ### Órgão
 1. Configurar opção de habilitação de órgão - Essa configuração permite definir quando a opção 2, 3 ou 4 será habilitada. 

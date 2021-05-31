@@ -1,12 +1,12 @@
-## Metadatas de atividades (Formulário dinâmico)
-### METADATAS INICIAIS
-* Código formulário-Metadata do tipo prompt que é usado para inserir o código de um formulário no qual será preenchido assim que o usuário executar a atividade.
+## METADATAS DE ATIVIDADES (Formulário dinâmico)
+### Metadatas Iniciais
+* Código formulário-Metadata do tipo prompt - é usado para inserir o código do formulário no qual será preenchido assim que o usuário executar a atividade.
 
 ![Metadas-Iniciais-Cod-Form.png](https://i.postimg.cc/R0s6MQ9x/Metadas-Iniciais-Cod-Form.png)
 
 ***
 
-### ESTATÍSTICAS
+### Estatísticas
 
 * Tipo de entidade responsável pela execução da atividade – Usado para definir qual tipo de entidade será responsável pela execução da atividade, seja cidadão, servidor público, sistema ou fornecedor.
  

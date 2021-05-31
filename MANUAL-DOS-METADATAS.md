@@ -174,49 +174,60 @@ Uma nova tela será aberta conforme a imagem abaixo, nela será possível buscar
 ![Taxa-Val-Taxa-Informado-Pelo-User.png](https://i.postimg.cc/bvHbGzF0/Taxa-Val-Taxa-Informado-Pelo-User.png)
 
 ### Órgão
-1. Configurar opção de habilitação de órgão - Essa configuração permite definir quando a opção 2, 3 ou 4 será habilitada. 
-- Para manter o campo visível na tela sem nenhuma condição você deve selecionar a opção “Desabilitado”;
-- Caso você selecionar a opção “Habilitar quando opção... 1/2/3” ou “Habilitado”, você deverá informar um valor válido para habilitar a opção. 
+1. Configura qual combo será usado para teste de visibilidade do campo, por exemplo, se for selecionado “Habilitar quando opção 1”. Isto significa que o campo só será exibido quando o combo de “Opção 1” for selecionado um valor válido configurado nos valores validos para habilitação.
 
- 
+![Orgao-Config-Opcao-Hab.png](https://i.postimg.cc/sf4kPXXB/Orgao-Config-Opcao-Hab.png)
 
 2. Valores validos para habilitação do combo de Órgão - Dentro desse metadata você deve incluir quais são os valores válidos para habilitação do combo de órgão, esse valor pode ser o código presente na lista de opções.
+
+![Orgao-Valor-Val-Hab.png](https://i.postimg.cc/025LVsMV/Orgao-Valor-Val-Hab.png)
 	 
 Após configurar a habilitação do combo órgão, ele será mostrado na tela conforme a imagem abaixo:
 
-	 
+![Orgao-Combo-Tela.png](https://i.postimg.cc/BQhRyV24/Orgao-Combo-Tela.png)
 
 ### Local
-1. Configurar opção de habilitação de local - Essa configuração permite definir quando a opção 2, 3 ou 4 será habilitada. 
-- Para manter o campo visível na tela sem nenhuma condição você deve selecionar a opção “Desabilitado”;
-- Caso você selecionar a opção “Habilitar quando opção... 1/2/3” ou “Habilitado”, você deverá informar um valor válido para habilitar a opção. 
-
+1. Configura qual combo será usado para teste de visibilidade do campo, por exemplo, se for selecionado “Habilitar quando opção 1”. Isto significa que o campo só será exibido quando o combo de “Opção 1” for selecionado um valor válido configurado nos valores validos para habilitação.
  
+![Local-Config-Opcao-Hab.png](https://i.postimg.cc/BZjhbnF9/Local-Config-Opcao-Hab.png)
 
-3. Valores validos para habilitação do combo de Local - Dentro desse metadata você deve incluir quais são os valores válidos para habilitação de local, esse valor pode ser o código presente na lista de opções.
+2. Valores validos para habilitação do combo de Local - Dentro desse metadata você deve incluir quais são os valores válidos para habilitação de local, esse valor pode ser o código presente na lista de opções.
  
+![Local-Valor-Val-Hab.png](https://i.postimg.cc/NGZdHv8y/Local-Valor-Val-Hab.png)
 
 Após configurar a habilitação do campo local, ele será mostrado na tela conforme a imagem abaixo:
  
-
+![Local-Campo-Tela.png](https://i.postimg.cc/z3mHXjgB/Local-Campo-Tela.png)
 
 ### Documentos Requisito
 1. Códigos de modelos de requisito de documento: Aqui é possível informar documentos que serão solicitados obrigatoriamente na atividade, podendo inclusive se assim estiver configurado no modelo, disponibilização do modelo para download no campo de requisito de documento na atividade despachar.
  
+![Doc-Cod-De-Modelo-De-Requisito.png](https://i.postimg.cc/KzknG4H0/Doc-Cod-De-Modelo-De-Requisito.png)
+
 ### Execução da Tarefa
 1. Gravar usuário em Relevant Data – Este campo permite selecionar qual relevant data irá armazenar o usuário que executou a tarefa.
 
+![Exec-Gravar-User-Rel-Dat.png](https://i.postimg.cc/mrh9jtBT/Exec-Gravar-User-Rel-Dat.png)
+
 2. Gravar data de criação em Relevant Data - Este campo permite selecionar qual relevant data irá armazenar a data de quando a atividade foi criada pelo usuário.
 
+![Exec-Gravar-Data-Criacao-Rel-Dat.png](https://i.postimg.cc/m2N72vmW/Exec-Gravar-Data-Criacao-Rel-Dat.png)
 
 3. Gravar data de finalização em Relevant Data - Este campo permite selecionar qual relevant data irá armazenar a data de quando a atividade foi finalizada pelo usuário.
 
+![Exec-Gravar-Data-Finalizacao-Rel-Dat.png](https://i.postimg.cc/cLxwKFzg/Exec-Gravar-Data-Finalizacao-Rel-Dat.png)
+
 4. Gravar mensagem do despacho em Relevant Data – Essa opção permite selecionar um Relevant data que irá armazenar qual foi a mensagem deixada no despacho pelo usuário que executou a atividade.
 
+![Exec-Gravar-Mensagem-Do-Despacho-Rel-Dat.png](https://i.postimg.cc/VkKMXjy7/Exec-Gravar-Mensagem-Do-Despacho-Rel-Dat.png)
 
 5. Correspondência sendo lida: Esta configuração deve ser selecionada quando se tratar de uma atividade de correspondência e apenas lá.
 
+![Exec-Correspondencia-Sendo-Lida.png](https://i.postimg.cc/7Yyg4HMN/Exec-Correspondencia-Sendo-Lida.png)
+
 6. Auto-executar? –Esta propriedade é utilizada quando se deseja que esta atividade em questão seja auto executada após uma atividade anterior ser concluída. Utiliza-se apenas quando há uma sequencia de atividades que uma mesma pessoa precisa executar evitando que após a conclusão de uma atividade o usuário precise ir ai inbox e executar outra tarefa na sequência do mesmo processo.
+
+![Exec-Auto-Executar.png](https://i.postimg.cc/HWMQFc5x/Exec-Auto-Executar.png)
 
 ### Encaminhamento
 
@@ -237,4 +248,5 @@ Após configurar a habilitação do campo local, ele será mostrado na tela conf
 ### Anexos
 
 1. Aguardar publicação de anexos? – Mesmo funcionamento dos metadatas do Formulário dinâmico.
+
 2. Relevant data para gravar Ids dos anexos – Mesmo funcionamento dos metadatas do Formulário dinâmico.

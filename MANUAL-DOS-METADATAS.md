@@ -1,35 +1,30 @@
 ## Metadatas de atividades (Formulário dinâmico)
 ### Metadatas iniciais
 1. Código formulário-Metadata do tipo prompt que é usado para inserir o código de um formulário no qual será preenchido assim que o usuário executar a atividade.
- 
+
+![Metadas-Iniciais-Cod-Form.png](https://i.postimg.cc/R0s6MQ9x/Metadas-Iniciais-Cod-Form.png)
 
 ### Estatísticas
 
 1. Tipo de entidade responsável pela execução da atividade – Usado para definir qual tipo de entidade será responsável pela execução da atividade, seja cidadão, servidor público, sistema ou fornecedor.
  
+![Estatistica-Tipo-Entidade-Execucao.png](https://i.postimg.cc/wB7JRbwj/Estatistica-Tipo-Entidade-Execucao.png)
 
 ### Conclusão
 
 1. Mensagem para exibição na conclusão da atividade – Neste campo é possível configurar uma mensagem que será exibida ao usuário quando a atividade for completada em substituição a mensagem padrão (‘Você está prestes a concluir esta atividade. Deseja continuar?’).
  
+![Conclusao-Mensagem.png](https://i.postimg.cc/SR2kWCw8/Conclusao-Mensagem.png)
 
 ### Anexos
 
 1. Aguardar publicação de anexos? –Quando esse metadata for marcado como “Sim” os documentos que forem anexados pelo usuário só serão publicados pela atividade de script “Publicar anexos” na qual deve ser usado em concomitância da configuração de Relevant Data para gravar os Ids dos documentos anexados.
 
- 
+![Anexos-Aguardar-Publicacao.png](https://i.postimg.cc/hPMfbWZ1/Anexos-Aguardar-Publicacao.png)
 
 2. Relevant data para gravar Ids dos anexos – Esse metadata é usado para gravar os Ids dos anexos, permitindo então publicá-los quando for necessário, esse Relevant data deve ser usado em uma atividade de script “Publicar anexos” e em concomitância com a configuração ‘Aguardar publicação de anexos’.
 
- 
-
-
-
-
-
-
-
-
+![Anexos-Relevant-Gravar-Ids-Anexos.png](https://i.postimg.cc/28C1Z8G5/Anexos-Relevant-Gravar-Ids-Anexos.png)
 
 ### Outros
 
@@ -38,27 +33,39 @@
 "Relevant data para gravar Ids dos anexos";
 "Carimbar documento(s) PDF?";
 
- 
+
+![Outros-Primeira-Atividade-Fluxo.png](https://i.postimg.cc/xjN4r9Vt/Outros-Primeira-Atividade-Fluxo.png)
 
 2. Auto-executar? –Esta propriedade é utilizada quando se deseja que esta atividade em questão seja auto executada após uma atividade anterior ser concluída. Utiliza-se apenas quando há uma sequencia de atividades que uma mesma pessoa precisa executar evitando que após a conclusão de uma atividade o usuário precise ir ai inbox e executar outra tarefa na sequência do mesmo processo.
- 
+
+![Outros-Auto-Executar.png](https://i.postimg.cc/gk9Bm1Yd/Outros-Auto-Executar.png)
  
 ## Metadatas de atividades (Despachar)
+
 ### Opção 1 
 
 1. Descrição da opção 1 – Local onde é descrito o nome do campo combo-box que será mostrado na tela.
  
+![Opcao1-Descricao.png](https://i.postimg.cc/8ztPWR5K/Opcao1-Descricao.png)
+
 2.Lista de opções 1 – Nessa lista você pode incluir um ou mais valores que serão mostrados dentro do combo-box para que o usuário selecione uma dessas opções inclusas.
  
- 
+![Opcao1-Lista-Opcoes1.png](https://i.postimg.cc/PJsthK3x/Opcao1-Lista-Opcoes1.png)
+
+![Opcao1-Lista-Opcoes2.png](https://i.postimg.cc/Fsv9BWkC/Opcao1-Lista-Opcoes2.png)
 
 Na tela de despacho o combo será mostrado conforme a imagem abaixo:
- 
+
+![Opcao1-Lista-Opcoes3.png](https://i.postimg.cc/jqPxv02J/Opcao1-Lista-Opcoes3.png)
 
 3. Gravar opção 1 em Relevant Data–Esse metadata permite selecionar qual será o relevant data ele que vai armazenar o valor selecionado na lista de opções, esse valor é passado pela função presente dentro do Gateway para verificar qual caminho o fluxo deve seguir.
- 
+
+![Opcao1-Gravar-Opcao-Em-Rel-Dat.png](https://i.postimg.cc/fL0w61vp/Opcao1-Gravar-Opcao-Em-Rel-Dat.png)
+
 4. Gravar descrição da opção 1 em Relevant Data– Esse Metadata permite indicar um relevant data que armazenará a descrição da opção selecionada no combo box. Por exe: Se for selecionado a opção 1, neste relevant será gravado “Aceita solicitação e emite taxa”. 
  
+![Opcao1-Gravar-Desc-Opcao-Em-Rel-Dat.png](https://i.postimg.cc/43y41YHJ/Opcao1-Gravar-Desc-Opcao-Em-Rel-Dat.png)
+
 ### Opção 2 / Opção 3 / Opção 4
 1. Descrição da Opção –Mesmo procedimento da Opção 1.
 2. Lista de opções –Mesmo procedimento da Opção 1.
@@ -68,49 +75,72 @@ Na tela de despacho o combo será mostrado conforme a imagem abaixo:
 - Para manter o campo visível na tela sem nenhuma condição você deve selecionar a opção “Desabilitado”;
 - Caso você selecionar a opção “Habilitar quando opção...1/2/3” ou “Habilitado”, você deverá informar um valor válido para habilitar a opção.
  
+![Opcao2-3-4-Config-Habilitacao.png](https://i.postimg.cc/1RjTjM7h/Opcao2-3-4-Config-Habilitacao.png)
+
 6. Valores válidos para habilitar opção - Dentro desse metadata você deve incluir quais são os valores válidos para habilitação do combo de usuário, esse valor pode ser o código presente na lista de opções.
 
- 
- 
+![Opcao2-3-4-Valores-Val-Habilitar1.png](https://i.postimg.cc/x8h4NTNT/Opcao2-3-4-Valores-Val-Habilitar1.png)
+
+![Opcao2-3-4-Valores-Val-Habilitar2.png](https://i.postimg.cc/BQPy9DR8/Opcao2-3-4-Valores-Val-Habilitar2.png)
 
 ### Combo usuário
+
 1. Filtro de papel para combo de usuários–Dentro desse filtro você deve escolher quais são as roles (papéis) que o usuário deve possuir para que seja possível escolhe-lo dentro desse combo.
  
+![Comb-User-Filtro-Papel.png](https://i.postimg.cc/Qxgzdsxs/Comb-User-Filtro-Papel.png)
+
 2. Filtro de UOs da instancia para o combo de usuário–Este campo habilita para que apenas usuários que estão na Unidade Organizacional que se encontra o processo sejam listados, evitando que apareçam pessoas com roles especificas de outras unidades organizacionais. 
  
+![Comb-User-Filtro-UOs-Instancia.png](https://i.postimg.cc/W12HDKhZ/Comb-User-Filtro-UOs-Instancia.png)
 
 3. Configurar habilitação do combo de usuário– Configura qual campo de opção será usado para teste de visibilidade do campo de usuário, por exemplo, se for selecionado “Habilitar quando opção 1”, isto significa que o combo de usuário só será exibido quando o campo de “Opção 1” for selecionado um valor válido configurado nos valores validos para habilitação. 
 Caso queira habilitar o combo de usuário para todas as “Opções” você deve selecionar “Habilitado”.
  
+![Comb-User-Config-Habil.png](https://i.postimg.cc/DzwHNDhh/Comb-User-Config-Habil.png)
 
 4. Valores validos para habilitação do combo de usuário – Dentro desse metadata você deve incluir quais são os valores válidos para habilitação do combo de usuário, esse valor deverá ser o código presente na lista de opções ou se caso o combo for “Habilitado” deve ser informado qualquer valor nesse campo para que o combo fique a mostra na tela.
  
+![Comb-User-Valor-Val.png](https://i.postimg.cc/QCG6jY2H/Comb-User-Valor-Val.png)
 
 5. Gravar usuário selecionado no combo em Relevant Data – Esta opção permite selecionar em qual relevant data será armazenado o usuário que foi selecionado no combo.
  
+![Comb-User-Grav-User-Selec-Combo.png](https://i.postimg.cc/FRJW5XnM/Comb-User-Grav-User-Selec-Combo.png)
+
 6. Combo usuário obrigatório? – Este metadata permite você obrigar o usuário a selecionar um usuário.
  
+![Comb-User-Obrig.png](https://i.postimg.cc/Zn8wnFmj/Comb-User-Obrig.png)
+
 7. Exibir apenas usuários do local selecionado? : Quando esta configuração esta habilitada o sistema ira filtrar os usuários contidos no local selecionado, campo este que deverá ser habilitado para o usuário selecionar antes do campo de usuário. 
  
+![Comb-User-Exibir-User-Local-Selec1.png](https://i.postimg.cc/TwZsp3D2/Comb-User-Exibir-User-Local-Selec1.png)
 
 8. Gravar usuário atual no Relevant Data: Armazena usuário que executou a atividade em Relevant Data informado.
  
+![Comb-User-Grav-User-Atual-Relev-Dat.png](https://i.postimg.cc/8ztnLH60/Comb-User-Grav-User-Atual-Relev-Dat.png)
+
 9. Exibir opção de lista de usuários – Quando selecionado a opção “Sim” uma lista será mostrada na tela permitindo adicionar um ou mais usuários.
  
+![Comb-User-Exibir-Opcao-Lista-User.png](https://i.postimg.cc/ZnpM3z88/Comb-User-Exibir-Opcao-Lista-User.png)
 
 Será mostrada na tela para o usuário a opção de “Adicionar usuário”.
  
+![Comb-User-Exibir-User-Local-Selec2.png](https://i.postimg.cc/Dy3DhmhB/Comb-User-Exibir-User-Local-Selec2.png)
+
 Uma nova tela será aberta conforme a imagem abaixo, nela será possível buscar e selecionar quais os usuários serão selecionados.
- 
+
+![Comb-User-Exibir-User-Local-Selec3.png](https://i.postimg.cc/430LSxwv/Comb-User-Exibir-User-Local-Selec3.png)
 
 1. Gravar usuários da lista em Relevant Data - Esta opção permite selecionar em qual relevant data será armazenado os usuários que foram selecionados na lista.
  
-
-
+![Comb-User-Grav-User-Lista-Em-Relev-Dat.png](https://i.postimg.cc/pdrcCFQX/Comb-User-Grav-User-Lista-Em-Relev-Dat.png)
 
 2. Exibir combo de usuário via prompt – Quando essa opção for marcada como “Sim” será mostrado na tela uma opção de “Pesquisar usuário” que quando for selecionada automaticamente será aberta uma nova tela permitindo pesquisar e selecionar o usuário desejado.
  
- 
+![Comb-User-Exibir-Combo-User-Prompt1.png](https://i.postimg.cc/tgvwG5Rx/Comb-User-Exibir-Combo-User-Prompt1.png)
+
+![Comb-User-Exibir-Combo-User-Prompt2.png](https://i.postimg.cc/85F3p6sn/Comb-User-Exibir-Combo-User-Prompt2.png)
+
+![Comb-User-Exibir-Combo-User-Prompt3.png](https://i.postimg.cc/ryrb7xBD/Comb-User-Exibir-Combo-User-Prompt3.png)
  
 ### Taxas da atividade
 1. Descrição da taxa– Nesse metadata deve ser informado qual será a descrição da taxa.

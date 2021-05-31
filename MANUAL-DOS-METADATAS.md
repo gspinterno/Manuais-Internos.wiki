@@ -1,22 +1,28 @@
 ## Metadatas de atividades (Formulário dinâmico)
-### Metadatas iniciais
-1. Código formulário-Metadata do tipo prompt que é usado para inserir o código de um formulário no qual será preenchido assim que o usuário executar a atividade.
+### METADATAS INICIAIS
+* Código formulário-Metadata do tipo prompt que é usado para inserir o código de um formulário no qual será preenchido assim que o usuário executar a atividade.
 
 ![Metadas-Iniciais-Cod-Form.png](https://i.postimg.cc/R0s6MQ9x/Metadas-Iniciais-Cod-Form.png)
 
-### Estatísticas
+***
 
-1. Tipo de entidade responsável pela execução da atividade – Usado para definir qual tipo de entidade será responsável pela execução da atividade, seja cidadão, servidor público, sistema ou fornecedor.
+### ESTATÍSTICAS
+
+* Tipo de entidade responsável pela execução da atividade – Usado para definir qual tipo de entidade será responsável pela execução da atividade, seja cidadão, servidor público, sistema ou fornecedor.
  
 ![Estatistica-Tipo-Entidade-Execucao.png](https://i.postimg.cc/wB7JRbwj/Estatistica-Tipo-Entidade-Execucao.png)
 
-### Conclusão
+***
 
-1. Mensagem para exibição na conclusão da atividade – Neste campo é possível configurar uma mensagem que será exibida ao usuário quando a atividade for completada em substituição a mensagem padrão (‘Você está prestes a concluir esta atividade. Deseja continuar?’).
+### CONCLUSÃO
+
+* Mensagem para exibição na conclusão da atividade – Neste campo é possível configurar uma mensagem que será exibida ao usuário quando a atividade for completada em substituição a mensagem padrão (‘Você está prestes a concluir esta atividade. Deseja continuar?’).
  
 ![Conclusao-Mensagem.png](https://i.postimg.cc/SR2kWCw8/Conclusao-Mensagem.png)
 
-### Anexos
+***
+
+### ANEXOS
 
 1. Aguardar publicação de anexos? –Quando esse metadata for marcado como “Sim” os documentos que forem anexados pelo usuário só serão publicados pela atividade de script “Publicar anexos” na qual deve ser usado em concomitância da configuração de Relevant Data para gravar os Ids dos documentos anexados.
 
@@ -26,7 +32,9 @@
 
 ![Anexos-Relevant-Gravar-Ids-Anexos.png](https://i.postimg.cc/28C1Z8G5/Anexos-Relevant-Gravar-Ids-Anexos.png)
 
-### Outros
+***
+
+### OUTROS
 
 1.	Marcar com sim, caso esta atividade seja a primeira do fluxo–Esse metadata deve ser marcado como “Sim” para que os seguintes metadatas tenham efeito:
 "Aguardar publicação de anexos?";
@@ -39,10 +47,12 @@
 2. Auto-executar? –Esta propriedade é utilizada quando se deseja que esta atividade em questão seja auto executada após uma atividade anterior ser concluída. Utiliza-se apenas quando há uma sequencia de atividades que uma mesma pessoa precisa executar evitando que após a conclusão de uma atividade o usuário precise ir ai inbox e executar outra tarefa na sequência do mesmo processo.
 
 ![Outros-Auto-Executar.png](https://i.postimg.cc/gk9Bm1Yd/Outros-Auto-Executar.png)
+
+***
  
 ## Metadatas de atividades (Despachar)
 
-### Opção 1 
+### OPÇÃO 1
 
 1. Descrição da opção 1 – Local onde é descrito o nome do campo combo-box que será mostrado na tela.
  
@@ -66,7 +76,9 @@ Na tela de despacho o combo será mostrado conforme a imagem abaixo:
  
 ![Opcao1-Gravar-Desc-Opcao-Em-Rel-Dat.png](https://i.postimg.cc/43y41YHJ/Opcao1-Gravar-Desc-Opcao-Em-Rel-Dat.png)
 
-### Opção 2 / Opção 3 / Opção 4
+***
+
+### OPÇÃO 2 / OPÇÃO 3 / OPÇÃO 4
 1. Descrição da Opção –Mesmo procedimento da Opção 1.
 2. Lista de opções –Mesmo procedimento da Opção 1.
 3. Gravar opção em Relevant Data - Mesmo procedimento da Opção 1.
@@ -81,7 +93,9 @@ Na tela de despacho o combo será mostrado conforme a imagem abaixo:
 
 ![Opcao2-3-4-Valores-Val-Habilitar2.png](https://i.postimg.cc/BQPy9DR8/Opcao2-3-4-Valores-Val-Habilitar2.png)
 
-### Combo usuário
+***
+
+### COMBO USUÁRIO
 
 1. Filtro de papel para combo de usuários–Dentro desse filtro você deve escolher quais são as roles (papéis) que o usuário deve possuir para que seja possível escolhe-lo dentro desse combo.
  
@@ -140,7 +154,9 @@ Uma nova tela será aberta conforme a imagem abaixo, nela será possível buscar
 
 ![Comb-User-Exibir-Combo-User-Prompt3.png](https://i.postimg.cc/ryrb7xBD/Comb-User-Exibir-Combo-User-Prompt3.png)
  
-### Taxas da atividade
+***
+
+### TAXAS DA ATIVIDADE
 1. Descrição da taxa– Nesse metadata deve ser informado qual será a descrição da taxa.
  
 ![Taxa-Descricao.png](https://i.postimg.cc/qBmsXvBj/Taxa-Descricao.png)
@@ -173,7 +189,9 @@ Uma nova tela será aberta conforme a imagem abaixo, nela será possível buscar
 
 ![Taxa-Val-Taxa-Informado-Pelo-User.png](https://i.postimg.cc/bvHbGzF0/Taxa-Val-Taxa-Informado-Pelo-User.png)
 
-### Órgão
+***
+
+### ÓRGÃO
 1. Configura qual combo será usado para teste de visibilidade do campo, por exemplo, se for selecionado “Habilitar quando opção 1”. Isto significa que o campo só será exibido quando o combo de “Opção 1” for selecionado um valor válido configurado nos valores validos para habilitação.
 
 ![Orgao-Config-Opcao-Hab.png](https://i.postimg.cc/sf4kPXXB/Orgao-Config-Opcao-Hab.png)
@@ -186,7 +204,9 @@ Após configurar a habilitação do combo órgão, ele será mostrado na tela co
 
 ![Orgao-Combo-Tela.png](https://i.postimg.cc/BQhRyV24/Orgao-Combo-Tela.png)
 
-### Local
+***
+
+### LOCAL
 1. Configura qual combo será usado para teste de visibilidade do campo, por exemplo, se for selecionado “Habilitar quando opção 1”. Isto significa que o campo só será exibido quando o combo de “Opção 1” for selecionado um valor válido configurado nos valores validos para habilitação.
  
 ![Local-Config-Opcao-Hab.png](https://i.postimg.cc/BZjhbnF9/Local-Config-Opcao-Hab.png)
@@ -199,12 +219,16 @@ Após configurar a habilitação do campo local, ele será mostrado na tela conf
  
 ![Local-Campo-Tela.png](https://i.postimg.cc/z3mHXjgB/Local-Campo-Tela.png)
 
-### Documentos Requisito
-1. Códigos de modelos de requisito de documento: Aqui é possível informar documentos que serão solicitados obrigatoriamente na atividade, podendo inclusive se assim estiver configurado no modelo, disponibilização do modelo para download no campo de requisito de documento na atividade despachar.
+***
+
+### DOCUMENTOS REQUISITO
+* Códigos de modelos de requisito de documento: Aqui é possível informar documentos que serão solicitados obrigatoriamente na atividade, podendo inclusive se assim estiver configurado no modelo, disponibilização do modelo para download no campo de requisito de documento na atividade despachar.
  
 ![Doc-Cod-De-Modelo-De-Requisito.png](https://i.postimg.cc/KzknG4H0/Doc-Cod-De-Modelo-De-Requisito.png)
 
-### Execução da Tarefa
+***
+
+### EXECUÇÃO DA TAREFA
 1. Gravar usuário em Relevant Data – Este campo permite selecionar qual relevant data irá armazenar o usuário que executou a tarefa.
 
 ![Exec-Gravar-User-Rel-Dat.png](https://i.postimg.cc/mrh9jtBT/Exec-Gravar-User-Rel-Dat.png)
@@ -229,23 +253,33 @@ Após configurar a habilitação do campo local, ele será mostrado na tela conf
 
 ![Exec-Auto-Executar.png](https://i.postimg.cc/HWMQFc5x/Exec-Auto-Executar.png)
 
-### Encaminhamento
+***
 
-1. Tipo encaminhamento: Campo para configurar opções similar ao campo de seleção 1, 2, 3 e 4, porém é uma configuração que não esta mais sendo utilizada (deprecated).
+### ENCAMINHAMENTO
 
-### Segurança
+* Tipo encaminhamento: Campo para configurar opções similar ao campo de seleção 1, 2, 3 e 4, porém é uma configuração que não esta mais sendo utilizada (deprecated).
 
-1. Roles liberadas para segurança de documentos
+***
 
-### Estatísticas
+### SEGURANÇA
 
-1. Tipo de entidade responsável pela execução da atividade – Mesmo funcionamento dos metadatas do Formulário dinâmico.
+* Roles liberadas para segurança de documentos
 
-### Conclusão
+***
 
-1. Mensagem para exibição na conclusão da atividade – Mesmo funcionamento dos metadatas do Formulário dinâmico.
+### ESTATÍSTICAS
 
-### Anexos
+* Tipo de entidade responsável pela execução da atividade – Mesmo funcionamento dos metadatas do Formulário dinâmico.
+
+***
+
+### CONCLUSÃO
+
+* Mensagem para exibição na conclusão da atividade – Mesmo funcionamento dos metadatas do Formulário dinâmico.
+
+***
+
+### ANEXOS
 
 1. Aguardar publicação de anexos? – Mesmo funcionamento dos metadatas do Formulário dinâmico.
 

@@ -121,7 +121,7 @@ Por exemplo, se nas configurações de habilitação do combo você selecionou a
 
 ### COMBO USUÁRIO
 
-Dentro da lista de **combo usuário** é possível realizar a configuração de um campo de seleção de usuários.
+Dentro da lista de **combo usuário** é possível realizar a configuração de um campo de seleção de usuários para que ele apareça na tela de execução da atividade.
 
 1. Filtro de papel para combo de usuários – Dentro desse filtro você deve escolher quais são as roles (papéis) que o usuário deve possuir para que seja possível escolhe-lo dentro desse combo.
  
@@ -185,9 +185,9 @@ Uma nova tela será aberta conforme a imagem abaixo, nela será possível buscar
 
 ### TAXAS DA ATIVIDADE
 
+Dentro da lista de **taxas da atividade** é possível realizar a configuração de um campo de taxas para que ele apareça na tela de execução da atividade.
 
-
-1. Descrição da taxa – Nesse metadata deve ser informado qual será a descrição da taxa.
+1. Descrição da taxa – Nesse metadata deve ser informado qual será a descrição do campo de taxa que será mostrado na tela.
  
 ![Taxa-Descricao.png](https://i.postimg.cc/qBmsXvBj/Taxa-Descricao.png)
 
@@ -195,7 +195,7 @@ Uma nova tela será aberta conforme a imagem abaixo, nela será possível buscar
 
 ![Taxa-Config-Hab.png](https://i.postimg.cc/yxr0Vvpw/Taxa-Config-Hab.png)
 
-3. Valores válidos para habilitar Taxa - Dentro desse metadata você deve incluir quais são os valores válidos para habilitação de taxa, esse valor pode ser o código presente na lista de opções.
+3. Valores válidos para habilitar Taxa - Dentro desse metadata você deve incluir quais são os valores válidos para habilitação de taxa, esse valor pode ser o código presente na lista de opções.<br/>
 Por exemplo, se nas configurações de habilitação do combo você selecionou a opção "Habilitar quando opção 1" significa que o valor válido para habilitação do combo deverá ser o código de alguma das opções presentes na lista do campo combo de opção 1. 
 
 
@@ -225,11 +225,13 @@ Por exemplo, se nas configurações de habilitação do combo você selecionou a
 
 ### ÓRGÃO
 
+Dentro da lista de **órgão** é possível realizar a configuração de um campo do tipo combo box para que ele apareça na tela de execução da atividade, este campo é usado para selecionar um órgão, como por exemplo secretarias.
+
 1. Configura qual combo será usado para teste de visibilidade do campo, por exemplo, se for selecionado “Habilitar quando opção 1”. Isto significa que o campo só será exibido quando o combo de “Opção 1” for selecionado um valor válido que foi  configurado nos valores validos para habilitação.
 
 ![Orgao-Config-Opcao-Hab.png](https://i.postimg.cc/sf4kPXXB/Orgao-Config-Opcao-Hab.png)
 
-2. Valores validos para habilitação do combo de Órgão - Dentro desse metadata você deve incluir quais são os valores válidos para habilitação do combo de órgão, esse valor pode ser o código presente na lista de opções.
+2. Valores validos para habilitação do combo de Órgão - Dentro desse metadata você deve incluir quais são os valores válidos para habilitação do combo de órgão, esse valor pode ser o código presente na lista de opções.<br/>
 Por exemplo, se nas configurações de habilitação do combo você selecionou a opção "Habilitar quando opção 1" significa que o valor válido para habilitação do combo deverá ser o código de alguma das opções presentes na lista do campo combo de opção 1.
 
 ![Orgao-Valor-Val-Hab.png](https://i.postimg.cc/025LVsMV/Orgao-Valor-Val-Hab.png)
@@ -241,13 +243,15 @@ Após configurar a habilitação do combo órgão, ele será mostrado na tela co
 ***
 
 ### LOCAL
+
+Dentro da lista de **local** é possível realizar a configuração de um campo do tipo prompt para que ele apareça na tela de execução da atividade, este campo é usado para pesquisar um local, como por exemplo a Praça do Cidadão.
+
 1. Configura qual combo será usado para teste de visibilidade do campo, por exemplo, se for selecionado “Habilitar quando opção 1”. Isto significa que o campo só será exibido quando o combo de “Opção 1” for selecionado um valor válido que foi  configurado nos valores validos para habilitação.
  
 ![Local-Config-Opcao-Hab.png](https://i.postimg.cc/BZjhbnF9/Local-Config-Opcao-Hab.png)
 
-2. Valores validos para habilitação do combo de Local - Dentro desse metadata você deve incluir quais são os valores válidos para habilitação de local, esse valor pode ser o código presente na lista de opções.
+2. Valores validos para habilitação do combo de Local - Dentro desse metadata você deve incluir quais são os valores válidos para habilitação de local, esse valor pode ser o código presente na lista de opções.<br/>
 Por exemplo, se nas configurações de habilitação do combo você selecionou a opção "Habilitar quando opção 1" significa que o valor válido para habilitação do combo deverá ser o código de alguma das opções presentes na lista do campo combo de opção 1.
-
 
 ![Local-Valor-Val-Hab.png](https://i.postimg.cc/NGZdHv8y/Local-Valor-Val-Hab.png)
 
@@ -258,6 +262,9 @@ Após configurar a habilitação do campo local, ele será mostrado na tela conf
 ***
 
 ### DOCUMENTOS REQUISITO
+
+Este metadata é usado para incluir documentos que serão solicitados na atividade.
+
 * Códigos de modelos de requisito de documento: Aqui é possível informar documentos que serão solicitados obrigatoriamente na atividade, podendo inclusive se assim estiver configurado no modelo, disponibilização do modelo para download no campo de requisito de documento na atividade despachar.
  
 ![Doc-Cod-De-Modelo-De-Requisito.png](https://i.postimg.cc/KzknG4H0/Doc-Cod-De-Modelo-De-Requisito.png)
@@ -265,6 +272,9 @@ Após configurar a habilitação do campo local, ele será mostrado na tela conf
 ***
 
 ### EXECUÇÃO DA TAREFA
+
+Na lista de **execução da tarefa** é possível gravar algumas informações da execução da tarefa, como por exemplo o usuário, datas, mensagem do campo de despacho, etc.
+
 1. Gravar usuário em Relevant Data – Este campo permite selecionar qual relevant data irá armazenar o usuário que executou a tarefa.
 
 ![Exec-Gravar-User-Rel-Dat.png](https://i.postimg.cc/mrh9jtBT/Exec-Gravar-User-Rel-Dat.png)
@@ -294,12 +304,6 @@ Após configurar a habilitação do campo local, ele será mostrado na tela conf
 ### ENCAMINHAMENTO
 
 * Tipo encaminhamento: Campo para configurar opções similar ao campo de seleção 1, 2, 3 e 4, porém é uma configuração que não esta mais sendo utilizada (deprecated).
-
-***
-
-### SEGURANÇA
-
-* Roles liberadas para segurança de documentos
 
 ***
 

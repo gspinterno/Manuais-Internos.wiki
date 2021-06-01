@@ -88,25 +88,30 @@ Na tela de despacho o combo será mostrado conforme a imagem abaixo:
 ![Opcao1-Lista-Opcoes3.png](https://i.postimg.cc/jqPxv02J/Opcao1-Lista-Opcoes3.png)
 
 3. Gravar opção 1 em Relevant Data – Esse metadata permite selecionar qual será o relevant data ele que vai armazenar o valor selecionado na lista de opções, esse valor é passado pela função presente dentro do Gateway para verificar qual caminho o fluxo deve seguir.
+Este relevant data configurado pode ser utilizado para realizar alternativas de rotas do fluxo, conforme a opção selecionada no combo o processo irá seguir determinado caminho conforme o valor retornado nesse relevant data, para realizar rotas alternativas no fluxo você deve acessar o fluxo no Genexus 16 Business Process Modeler.
 
 ![Opcao1-Gravar-Opcao-Em-Rel-Dat.png](https://i.postimg.cc/fL0w61vp/Opcao1-Gravar-Opcao-Em-Rel-Dat.png)
 
-4. Gravar descrição da opção 1 em Relevant Data– Esse Metadata permite indicar um relevant data que armazenará a descrição da opção selecionada no combo box. Por exe: Se for selecionado a opção 1, neste relevant será gravado “Aceita solicitação e emite taxa”. 
+4. Gravar descrição da opção 1 em Relevant Data – Esse Metadata permite indicar um relevant data que armazenará a descrição da opção selecionada no combo box. Por exemplo: Se for selecionado a opção 1, neste relevant será gravado “Aceita solicitação e emite taxa”. 
  
 ![Opcao1-Gravar-Desc-Opcao-Em-Rel-Dat.png](https://i.postimg.cc/43y41YHJ/Opcao1-Gravar-Desc-Opcao-Em-Rel-Dat.png)
 
 ***
 
 ### OPÇÃO 2 / OPÇÃO 3 / OPÇÃO 4
-1. Descrição da Opção –Mesmo procedimento da Opção 1.
-2. Lista de opções –Mesmo procedimento da Opção 1.
-3. Gravar opção em Relevant Data - Mesmo procedimento da Opção 1.
-4. Gravar descrição da opção em Relevant Data–Mesmo procedimento da Opção 1.
+
+Dentro das listas de **opções 2, 3 e 4** é possível configurar um campo do tipo combo box na tela conforme o campo de **opção 1**.
+
+1. Descrição da Opção – Mesmo procedimento da Opção 1 explicado acima.
+2. Lista de opções – Mesmo procedimento da Opção 1 explicado acima.
+3. Gravar opção em Relevant Data - Mesmo procedimento da Opção 1 explicado acima.
+4. Gravar descrição da opção em Relevant Data–Mesmo procedimento da Opção 1 explicado acima.
 5. Configurar habilitação do combo – Configura qual combo será usado para teste de visibilidade do campo, por exemplo, se for selecionado “Habilitar quando opção 1”. Isto significa que o combo só será exibido quando o combo de “Opção 1” for selecionado um valor válido configurado nos valores validos para habilitação.
  
 ![Opcao2-3-4-Config-Habilitacao.png](https://i.postimg.cc/1RjTjM7h/Opcao2-3-4-Config-Habilitacao.png)
 
 6. Valores válidos para habilitar opção - Dentro desse metadata você deve incluir quais são os valores válidos para habilitação do combo de usuário, esse valor pode ser o código presente na lista de opções.
+Por exemplo, se nas configurações de habilitação do combo você selecionou a opção "Habilitar quando opção 1" significa que o valor válido para habilitação do combo deverá ser o código de alguma das opções presentes na lista do campo combo de opção 1.
 
 ![Opcao2-3-4-Valores-Val-Habilitar1.png](https://i.postimg.cc/x8h4NTNT/Opcao2-3-4-Valores-Val-Habilitar1.png)
 
@@ -116,11 +121,13 @@ Na tela de despacho o combo será mostrado conforme a imagem abaixo:
 
 ### COMBO USUÁRIO
 
-1. Filtro de papel para combo de usuários–Dentro desse filtro você deve escolher quais são as roles (papéis) que o usuário deve possuir para que seja possível escolhe-lo dentro desse combo.
+Dentro da lista de **combo usuário** é possível realizar a configuração de um campo 
+
+1. Filtro de papel para combo de usuários – Dentro desse filtro você deve escolher quais são as roles (papéis) que o usuário deve possuir para que seja possível escolhe-lo dentro desse combo.
  
 ![Comb-User-Filtro-Papel.png](https://i.postimg.cc/Qxgzdsxs/Comb-User-Filtro-Papel.png)
 
-2. Filtro de UOs da instancia para o combo de usuário–Este campo habilita para que apenas usuários que estão na Unidade Organizacional que se encontra o processo sejam listados, evitando que apareçam pessoas com roles especificas de outras unidades organizacionais. 
+2. Filtro de UOs da instancia para o combo de usuário – Este campo habilita para que apenas usuários que estão na Unidade Organizacional que se encontra o processo sejam listados, evitando que apareçam pessoas com roles especificas de outras unidades organizacionais. 
  
 ![Comb-User-Filtro-UOs-Instancia.png](https://i.postimg.cc/W12HDKhZ/Comb-User-Filtro-UOs-Instancia.png)
 

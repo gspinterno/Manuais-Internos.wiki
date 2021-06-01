@@ -105,8 +105,8 @@ Dentro das listas de **opções 2, 3 e 4** é possível configurar um campo do t
 1. Descrição da Opção – Mesmo procedimento da Opção 1 explicado acima.
 2. Lista de opções – Mesmo procedimento da Opção 1 explicado acima.
 3. Gravar opção em Relevant Data - Mesmo procedimento da Opção 1 explicado acima.
-4. Gravar descrição da opção em Relevant Data–Mesmo procedimento da Opção 1 explicado acima.
-5. Configurar habilitação do combo – Configura qual combo será usado para teste de visibilidade do campo, por exemplo, se for selecionado “Habilitar quando opção 1”. Isto significa que o combo só será exibido quando o combo de “Opção 1” for selecionado um valor válido configurado nos valores validos para habilitação.
+4. Gravar descrição da opção em Relevant Data – Mesmo procedimento da Opção 1 explicado acima.
+5. Configurar habilitação do combo – Configura qual combo será usado para teste de visibilidade do campo, por exemplo, se for selecionado “Habilitar quando opção 1”. Isto significa que o combo só será exibido quando o combo de “Opção 1” for selecionado um valor válido que foi configurado nos valores validos para habilitação.
  
 ![Opcao2-3-4-Config-Habilitacao.png](https://i.postimg.cc/1RjTjM7h/Opcao2-3-4-Config-Habilitacao.png)
 
@@ -131,7 +131,7 @@ Dentro da lista de **combo usuário** é possível realizar a configuração de 
  
 ![Comb-User-Filtro-UOs-Instancia.png](https://i.postimg.cc/W12HDKhZ/Comb-User-Filtro-UOs-Instancia.png)
 
-3. Configurar habilitação do combo de usuário – Configura qual campo de opção será usado para teste de visibilidade do campo de usuário, por exemplo, se for selecionado “Habilitar quando opção 1”, isto significa que o combo de usuário só será exibido quando o campo de “Opção 1” for selecionado um valor válido configurado nos valores validos para habilitação. <br/>
+3. Configurar habilitação do combo de usuário – Configura qual campo de opção será usado para teste de visibilidade do campo de usuário, por exemplo, se for selecionado “Habilitar quando opção 1”, isto significa que o combo de usuário só será exibido quando o campo de “Opção 1” for selecionado um valor válido que foi  configurado nos valores validos para habilitação. <br/>
 Caso queira habilitar o combo de usuário para todas as “Opções” você deve selecionar “Habilitado”.
  
 ![Comb-User-Config-Habil.png](https://i.postimg.cc/DzwHNDhh/Comb-User-Config-Habil.png)
@@ -145,7 +145,7 @@ Por exemplo, se nas configurações de habilitação do combo você selecionou a
  
 ![Comb-User-Grav-User-Selec-Combo.png](https://i.postimg.cc/FRJW5XnM/Comb-User-Grav-User-Selec-Combo.png)
 
-6. Combo usuário obrigatório? – Este metadata permite você obrigar o usuário a selecionar um usuário.
+6. Combo usuário obrigatório? – Este metadata é usado para que o campo seja preenchido de forma obrigatória na hora da execução da atividade do processo.
  
 ![Comb-User-Obrig.png](https://i.postimg.cc/Zn8wnFmj/Comb-User-Obrig.png)
 
@@ -153,7 +153,7 @@ Por exemplo, se nas configurações de habilitação do combo você selecionou a
  
 ![Comb-User-Exibir-User-Local-Selec1.png](https://i.postimg.cc/TwZsp3D2/Comb-User-Exibir-User-Local-Selec1.png)
 
-8. Gravar usuário atual no Relevant Data: Armazena usuário que executou a atividade em Relevant Data informado.
+8. Gravar usuário atual no Relevant Data: Armazena o usuário que executou a atividade em Relevant Data informado.
  
 ![Comb-User-Grav-User-Atual-Relev-Dat.png](https://i.postimg.cc/8ztnLH60/Comb-User-Grav-User-Atual-Relev-Dat.png)
 
@@ -184,11 +184,14 @@ Uma nova tela será aberta conforme a imagem abaixo, nela será possível buscar
 ***
 
 ### TAXAS DA ATIVIDADE
-1. Descrição da taxa– Nesse metadata deve ser informado qual será a descrição da taxa.
+
+
+
+1. Descrição da taxa – Nesse metadata deve ser informado qual será a descrição da taxa.
  
 ![Taxa-Descricao.png](https://i.postimg.cc/qBmsXvBj/Taxa-Descricao.png)
 
-2. Configurar habilitação do campo de taxa – Configura qual campo será usado para teste de visibilidade do campo de taxa, por exemplo, se for selecionado “Habilitar quando opção 1”. Isto significa que o campo de taxa só será exibido quando o combo de “Opção 1” for selecionado um valor válido configurado nos valores validos para habilitação.
+2. Configurar habilitação do campo de taxa – Configura qual campo será usado para teste de visibilidade do campo de taxa, por exemplo, se for selecionado “Habilitar quando opção 1”. Isto significa que o campo de taxa só será exibido quando o combo de “Opção 1” for selecionado um valor válido que foi  configurado nos valores validos para habilitação.
  
 ![Taxa-Config-Hab.png](https://i.postimg.cc/yxr0Vvpw/Taxa-Config-Hab.png)
 
@@ -219,7 +222,7 @@ Uma nova tela será aberta conforme a imagem abaixo, nela será possível buscar
 ***
 
 ### ÓRGÃO
-1. Configura qual combo será usado para teste de visibilidade do campo, por exemplo, se for selecionado “Habilitar quando opção 1”. Isto significa que o campo só será exibido quando o combo de “Opção 1” for selecionado um valor válido configurado nos valores validos para habilitação.
+1. Configura qual combo será usado para teste de visibilidade do campo, por exemplo, se for selecionado “Habilitar quando opção 1”. Isto significa que o campo só será exibido quando o combo de “Opção 1” for selecionado um valor válido que foi  configurado nos valores validos para habilitação.
 
 ![Orgao-Config-Opcao-Hab.png](https://i.postimg.cc/sf4kPXXB/Orgao-Config-Opcao-Hab.png)
 
@@ -234,7 +237,7 @@ Após configurar a habilitação do combo órgão, ele será mostrado na tela co
 ***
 
 ### LOCAL
-1. Configura qual combo será usado para teste de visibilidade do campo, por exemplo, se for selecionado “Habilitar quando opção 1”. Isto significa que o campo só será exibido quando o combo de “Opção 1” for selecionado um valor válido configurado nos valores validos para habilitação.
+1. Configura qual combo será usado para teste de visibilidade do campo, por exemplo, se for selecionado “Habilitar quando opção 1”. Isto significa que o campo só será exibido quando o combo de “Opção 1” for selecionado um valor válido que foi  configurado nos valores validos para habilitação.
  
 ![Local-Config-Opcao-Hab.png](https://i.postimg.cc/BZjhbnF9/Local-Config-Opcao-Hab.png)
 

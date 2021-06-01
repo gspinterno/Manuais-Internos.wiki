@@ -1,15 +1,31 @@
-## METADATAS DE ATIVIDADES (Formulário dinâmico)
-### Metadatas Iniciais
-* Código formulário-Metadata do tipo prompt - é usado para inserir o código do formulário no qual será preenchido assim que o usuário executar a atividade.
-
-![Metadas-Iniciais-Cod-Form.png](https://i.postimg.cc/R0s6MQ9x/Metadas-Iniciais-Cod-Form.png)
+## METADATAS DE ATIVIDADES (TELA DE FORMULÁRIO DINÂMICO)
 
 ***
 
-### Estatísticas
+* Código formulário - Ao você selecionar o prompt de pesquisa nesse campo será aberto uma lista com todos os formulários que foram criados, você pode selecionar um deles para que o usuário preencha na execução da atividade do processo.
 
-* Tipo de entidade responsável pela execução da atividade – Usado para definir qual tipo de entidade será responsável pela execução da atividade, seja cidadão, servidor público, sistema ou fornecedor.
- 
+![Metadas-Iniciais-Cod-Form.png](https://i.postimg.cc/R0s6MQ9x/Metadas-Iniciais-Cod-Form.png)
+
+
+* Instância
+
+
+* Parâmetro extra
+
+
+* Multi instância?
+
+
+* Lista de usuários que executaram
+
+
+***
+
+### ESTATÍSTICAS
+
+* Tipo de entidade responsável pela execução da atividade – Usado para definir qual tipo de entidade será responsável pela execução da atividade do processo, seja cidadão, servidor público, sistema ou fornecedor.<br/>
+Exemplo, para que a atividade seja executada somente por um usuário cidadão, você deve selecionar a opção "Cidadão". O mesmo deve ser realizado caso você queira que a entidade responsável seja um servidor público, sistema ou fornecedor.
+
 ![Estatistica-Tipo-Entidade-Execucao.png](https://i.postimg.cc/wB7JRbwj/Estatistica-Tipo-Entidade-Execucao.png)
 
 ***
@@ -17,14 +33,16 @@
 ### CONCLUSÃO
 
 * Mensagem para exibição na conclusão da atividade – Neste campo é possível configurar uma mensagem que será exibida ao usuário quando a atividade for completada em substituição a mensagem padrão (‘Você está prestes a concluir esta atividade. Deseja continuar?’).
- 
+
 ![Conclusao-Mensagem.png](https://i.postimg.cc/SR2kWCw8/Conclusao-Mensagem.png)
 
 ***
 
 ### ANEXOS
 
-1. Aguardar publicação de anexos? –Quando esse metadata for marcado como “Sim” os documentos que forem anexados pelo usuário só serão publicados pela atividade de script “Publicar anexos” na qual deve ser usado em concomitância da configuração de Relevant Data para gravar os Ids dos documentos anexados.
+Os metadatas **anexos** da tela de formulário dinâmico são usados somente para decidir e configurar quando deve ocorrer a publicação dos documentos que foram anexados na atividade em que o usuário executou.
+
+1. Aguardar publicação de anexos? – Quando esse metadata for marcado como “Sim” os documentos que forem anexados pelo usuário só serão publicados pela atividade de script “Publicar anexos” na qual deve ser usado em concomitância da configuração de Relevant Data para gravar os Ids dos documentos anexados.
 
 ![Anexos-Aguardar-Publicacao.png](https://i.postimg.cc/hPMfbWZ1/Anexos-Aguardar-Publicacao.png)
 
@@ -36,29 +54,30 @@
 
 ### OUTROS
 
-1.	Marcar com sim, caso esta atividade seja a primeira do fluxo–Esse metadata deve ser marcado como “Sim” para que os seguintes metadatas tenham efeito:
+1. Marcar com sim, caso esta atividade seja a primeira do fluxo – Quando esta atividade for a primeira do fluxo esse metadata deve ser marcado como “Sim” para que os seguintes metadatas tenham efeito:
 "Aguardar publicação de anexos?";
 "Relevant data para gravar Ids dos anexos";
 "Carimbar documento(s) PDF?";
 
-
 ![Outros-Primeira-Atividade-Fluxo.png](https://i.postimg.cc/xjN4r9Vt/Outros-Primeira-Atividade-Fluxo.png)
 
-2. Auto-executar? –Esta propriedade é utilizada quando se deseja que esta atividade em questão seja auto executada após uma atividade anterior ser concluída. Utiliza-se apenas quando há uma sequencia de atividades que uma mesma pessoa precisa executar evitando que após a conclusão de uma atividade o usuário precise ir ai inbox e executar outra tarefa na sequência do mesmo processo.
+2. Auto-executar? – Esta propriedade é utilizada quando se deseja que esta atividade em questão seja auto executada após uma atividade anterior ser concluída. Utiliza-se apenas quando há uma sequencia de atividades que uma mesma pessoa precisa executar evitando que após a conclusão de uma atividade o usuário precise ir ao inbox e executar outra tarefa na sequência do mesmo processo.
 
 ![Outros-Auto-Executar.png](https://i.postimg.cc/gk9Bm1Yd/Outros-Auto-Executar.png)
 
 ***
  
-## Metadatas de atividades (Despachar)
+## METADATAS DE ATIVIDADES (TELA DE DESPACHO)
 
 ### OPÇÃO 1
 
-1. Descrição da opção 1 – Local onde é descrito o nome do campo combo-box que será mostrado na tela.
+Dentro dessa lista de **opção 1** é possível configurar um campo do tipo combo box na tela.
+
+1. Descrição da opção 1 – Local onde é descrito o nome do campo combo-box que será mostrado na tela que será aberta na execução da atividade do processo.
  
 ![Opcao1-Descricao.png](https://i.postimg.cc/8ztPWR5K/Opcao1-Descricao.png)
 
-2.Lista de opções 1 – Nessa lista você pode incluir um ou mais valores que serão mostrados dentro do combo-box para que o usuário selecione uma dessas opções inclusas.
+2. Lista de opções 1 – Nessa lista você deve incluir um código e uma descrição para a opção a ser mostrada no combo, o código que você informar será armazenado no relevant data que você deve configurar no metadata 'Gravar opção 1 em Relevant Data'.
  
 ![Opcao1-Lista-Opcoes1.png](https://i.postimg.cc/PJsthK3x/Opcao1-Lista-Opcoes1.png)
 
@@ -68,7 +87,7 @@ Na tela de despacho o combo será mostrado conforme a imagem abaixo:
 
 ![Opcao1-Lista-Opcoes3.png](https://i.postimg.cc/jqPxv02J/Opcao1-Lista-Opcoes3.png)
 
-3. Gravar opção 1 em Relevant Data–Esse metadata permite selecionar qual será o relevant data ele que vai armazenar o valor selecionado na lista de opções, esse valor é passado pela função presente dentro do Gateway para verificar qual caminho o fluxo deve seguir.
+3. Gravar opção 1 em Relevant Data – Esse metadata permite selecionar qual será o relevant data ele que vai armazenar o valor selecionado na lista de opções, esse valor é passado pela função presente dentro do Gateway para verificar qual caminho o fluxo deve seguir.
 
 ![Opcao1-Gravar-Opcao-Em-Rel-Dat.png](https://i.postimg.cc/fL0w61vp/Opcao1-Gravar-Opcao-Em-Rel-Dat.png)
 

@@ -87,7 +87,7 @@ Na tela de despacho o combo será mostrado conforme a imagem abaixo:
 
 ![Opcao1-Lista-Opcoes3.png](https://i.postimg.cc/jqPxv02J/Opcao1-Lista-Opcoes3.png)
 
-3. Gravar opção 1 em Relevant Data – Esse metadata permite selecionar qual será o relevant data ele que vai armazenar o valor selecionado na lista de opções, esse valor é passado pela função presente dentro do Gateway para verificar qual caminho o fluxo deve seguir.
+3. Gravar opção 1 em Relevant Data – Esse metadata permite selecionar qual será o relevant data ele que vai armazenar o valor selecionado na lista de opções, esse valor é passado pela função presente dentro do Gateway para verificar qual caminho o fluxo deve seguir.<br/>
 Este relevant data configurado pode ser utilizado para realizar alternativas de rotas do fluxo, conforme a opção selecionada no combo o processo irá seguir determinado caminho conforme o valor retornado nesse relevant data, para realizar rotas alternativas no fluxo você deve acessar o fluxo no Genexus 16 Business Process Modeler.
 
 ![Opcao1-Gravar-Opcao-Em-Rel-Dat.png](https://i.postimg.cc/fL0w61vp/Opcao1-Gravar-Opcao-Em-Rel-Dat.png)
@@ -110,7 +110,7 @@ Dentro das listas de **opções 2, 3 e 4** é possível configurar um campo do t
  
 ![Opcao2-3-4-Config-Habilitacao.png](https://i.postimg.cc/1RjTjM7h/Opcao2-3-4-Config-Habilitacao.png)
 
-6. Valores válidos para habilitar opção - Dentro desse metadata você deve incluir quais são os valores válidos para habilitação do combo de usuário, esse valor pode ser o código presente na lista de opções.
+6. Valores válidos para habilitar opção - Dentro desse metadata você deve incluir quais são os valores válidos para habilitação do combo de usuário, esse valor pode ser o código presente na lista de opções.<br/>
 Por exemplo, se nas configurações de habilitação do combo você selecionou a opção "Habilitar quando opção 1" significa que o valor válido para habilitação do combo deverá ser o código de alguma das opções presentes na lista do campo combo de opção 1.
 
 ![Opcao2-3-4-Valores-Val-Habilitar1.png](https://i.postimg.cc/x8h4NTNT/Opcao2-3-4-Valores-Val-Habilitar1.png)
@@ -136,7 +136,7 @@ Caso queira habilitar o combo de usuário para todas as “Opções” você dev
  
 ![Comb-User-Config-Habil.png](https://i.postimg.cc/DzwHNDhh/Comb-User-Config-Habil.png)
 
-4. Valores válidos para habilitação do combo de usuário – Dentro desse metadata você deve incluir quais são os valores válidos para habilitação do combo de usuário, esse valor deverá ser o código presente na lista de opções ou se caso o combo for “Habilitado” deve ser informado qualquer valor nesse campo para que o combo fique a mostra na tela.
+4. Valores válidos para habilitação do combo de usuário – Dentro desse metadata você deve incluir quais são os valores válidos para habilitação do combo de usuário, esse valor deverá ser o código presente na lista de opções ou se caso o combo for “Habilitado” deve ser informado qualquer valor nesse campo para que o combo fique a mostra na tela.<br/>
 Por exemplo, se nas configurações de habilitação do combo você selecionou a opção "Habilitar quando opção 1" significa que o valor válido para habilitação do combo deverá ser o código de alguma das opções presentes na lista do campo combo de opção 1.
  
 ![Comb-User-Valor-Val.png](https://i.postimg.cc/QCG6jY2H/Comb-User-Valor-Val.png)
@@ -191,12 +191,14 @@ Uma nova tela será aberta conforme a imagem abaixo, nela será possível buscar
  
 ![Taxa-Descricao.png](https://i.postimg.cc/qBmsXvBj/Taxa-Descricao.png)
 
-2. Configurar habilitação do campo de taxa – Configura qual campo será usado para teste de visibilidade do campo de taxa, por exemplo, se for selecionado “Habilitar quando opção 1”. Isto significa que o campo de taxa só será exibido quando o combo de “Opção 1” for selecionado um valor válido que foi  configurado nos valores validos para habilitação.
- 
+2. Configurar habilitação do campo de taxa – Configura qual campo será usado para teste de visibilidade do campo de taxa, por exemplo, se for selecionado “Habilitar quando opção 1”. Isto significa que o campo de taxa só será exibido quando o combo de “Opção 1” for selecionado um valor válido que foi  configurado nos valores validos para habilitação.<br/>
+
 ![Taxa-Config-Hab.png](https://i.postimg.cc/yxr0Vvpw/Taxa-Config-Hab.png)
 
 3. Valores válidos para habilitar Taxa - Dentro desse metadata você deve incluir quais são os valores válidos para habilitação de taxa, esse valor pode ser o código presente na lista de opções.
- 
+Por exemplo, se nas configurações de habilitação do combo você selecionou a opção "Habilitar quando opção 1" significa que o valor válido para habilitação do combo deverá ser o código de alguma das opções presentes na lista do campo combo de opção 1. 
+
+
 ![Taxa-Valores-Val-Hab.png](https://i.postimg.cc/tTq6WLLK/Taxa-Valores-Val-Hab.png)
 
 4. Roles habilitadas para emissão da taxa–Aqui são configuradas as roles que poderão emitir taxa, fazendo com que um usuário sem a permissão de emitir taxa, não possa selecionar uma opção do combo de qualquer uma das opções (1, 2, 3 ou 4) e tampouco possam visualizar campo para selecionar taxas, até por que a opção de visibilidade não será disponibilizado para o usuário em questão.
@@ -222,11 +224,13 @@ Uma nova tela será aberta conforme a imagem abaixo, nela será possível buscar
 ***
 
 ### ÓRGÃO
+
 1. Configura qual combo será usado para teste de visibilidade do campo, por exemplo, se for selecionado “Habilitar quando opção 1”. Isto significa que o campo só será exibido quando o combo de “Opção 1” for selecionado um valor válido que foi  configurado nos valores validos para habilitação.
 
 ![Orgao-Config-Opcao-Hab.png](https://i.postimg.cc/sf4kPXXB/Orgao-Config-Opcao-Hab.png)
 
 2. Valores validos para habilitação do combo de Órgão - Dentro desse metadata você deve incluir quais são os valores válidos para habilitação do combo de órgão, esse valor pode ser o código presente na lista de opções.
+Por exemplo, se nas configurações de habilitação do combo você selecionou a opção "Habilitar quando opção 1" significa que o valor válido para habilitação do combo deverá ser o código de alguma das opções presentes na lista do campo combo de opção 1.
 
 ![Orgao-Valor-Val-Hab.png](https://i.postimg.cc/025LVsMV/Orgao-Valor-Val-Hab.png)
 	 
@@ -242,7 +246,9 @@ Após configurar a habilitação do combo órgão, ele será mostrado na tela co
 ![Local-Config-Opcao-Hab.png](https://i.postimg.cc/BZjhbnF9/Local-Config-Opcao-Hab.png)
 
 2. Valores validos para habilitação do combo de Local - Dentro desse metadata você deve incluir quais são os valores válidos para habilitação de local, esse valor pode ser o código presente na lista de opções.
- 
+Por exemplo, se nas configurações de habilitação do combo você selecionou a opção "Habilitar quando opção 1" significa que o valor válido para habilitação do combo deverá ser o código de alguma das opções presentes na lista do campo combo de opção 1.
+
+
 ![Local-Valor-Val-Hab.png](https://i.postimg.cc/NGZdHv8y/Local-Valor-Val-Hab.png)
 
 Após configurar a habilitação do campo local, ele será mostrado na tela conforme a imagem abaixo:

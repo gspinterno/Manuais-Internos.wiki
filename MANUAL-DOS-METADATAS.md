@@ -54,10 +54,10 @@ Os metadatas **anexos** da tela de formulário dinâmico são usados somente par
 
 ### OUTROS
 
-1. Marcar com sim, caso esta atividade seja a primeira do fluxo – Quando esta atividade for a primeira do fluxo esse metadata deve ser marcado como “Sim” para que os seguintes metadatas tenham efeito:
-"Aguardar publicação de anexos?";
-"Relevant data para gravar Ids dos anexos";
-"Carimbar documento(s) PDF?";
+1. Marcar com sim, caso esta atividade seja a primeira do fluxo – Quando esta atividade for a primeira do fluxo esse metadata deve ser marcado como “Sim” para que os seguintes metadatas tenham efeito:<br/>
+"Aguardar publicação de anexos?";<br/>
+"Relevant data para gravar Ids dos anexos";<br/>
+"Carimbar documento(s) PDF?";<br/>
 
 ![Outros-Primeira-Atividade-Fluxo.png](https://i.postimg.cc/xjN4r9Vt/Outros-Primeira-Atividade-Fluxo.png)
 

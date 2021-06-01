@@ -121,7 +121,7 @@ Por exemplo, se nas configurações de habilitação do combo você selecionou a
 
 ### COMBO USUÁRIO
 
-Dentro da lista de **combo usuário** é possível realizar a configuração de um campo 
+Dentro da lista de **combo usuário** é possível realizar a configuração de um campo de seleção de usuários.
 
 1. Filtro de papel para combo de usuários – Dentro desse filtro você deve escolher quais são as roles (papéis) que o usuário deve possuir para que seja possível escolhe-lo dentro desse combo.
  
@@ -136,7 +136,8 @@ Caso queira habilitar o combo de usuário para todas as “Opções” você dev
  
 ![Comb-User-Config-Habil.png](https://i.postimg.cc/DzwHNDhh/Comb-User-Config-Habil.png)
 
-4. Valores validos para habilitação do combo de usuário – Dentro desse metadata você deve incluir quais são os valores válidos para habilitação do combo de usuário, esse valor deverá ser o código presente na lista de opções ou se caso o combo for “Habilitado” deve ser informado qualquer valor nesse campo para que o combo fique a mostra na tela.
+4. Valores válidos para habilitação do combo de usuário – Dentro desse metadata você deve incluir quais são os valores válidos para habilitação do combo de usuário, esse valor deverá ser o código presente na lista de opções ou se caso o combo for “Habilitado” deve ser informado qualquer valor nesse campo para que o combo fique a mostra na tela.
+Por exemplo, se nas configurações de habilitação do combo você selecionou a opção "Habilitar quando opção 1" significa que o valor válido para habilitação do combo deverá ser o código de alguma das opções presentes na lista do campo combo de opção 1.
  
 ![Comb-User-Valor-Val.png](https://i.postimg.cc/QCG6jY2H/Comb-User-Valor-Val.png)
 
